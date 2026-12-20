@@ -1,0 +1,61 @@
+name: منشورات العلاقات العامة
+on:
+  schedule:
+    # كل ساعتين: يقرأ آخر بوست من صفحة العلاقات العامة بإدارة العياط، ولو فيه جديد يحدّث الموقع.
+    - cron: "5 */2 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+
+concurrency:
+  group: repo-write
+  cancel-in-progress: false
+jobs:
+  pr-news:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: تجهيز كروم للقراءة من غير تسجيل دخول
+        id: chrome
+        uses: browser-actions/setup-chrome@v1
+        with:
+          chrome-version: stable
+      - name: جمع آخر منشورات صفحة العلاقات العامة
+        env:
+          MAX_POSTS: "4"
+          FB_PAGE_ID: "100036605847151"
+          FB_PAGE_NAME: "ادارة العلاقات العامه بادارة العياط"
+          CHROME_BIN: ${{ steps.chrome.outputs.chrome-path }}
+        run: node tools/pr-news.mjs
+      - name: مزامنة رقم إصدار الملفات في index.html
+        run: node scripts/cache-bust.mjs
+      - name: حفظ المنشورات والصور
+        run: |
+          git config user.name "pr-news-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add public-relations.json pr-images index.html .cache-manifest.json
+          if git diff --staged --quiet; then
+            echo "مفيش تغيير في منشورات العلاقات العامة"
+          else
+            git commit -m "تحديث منشورات العلاقات العامة"
+            if [ "$(git rev-parse --abbrev-ref HEAD)" = "HEAD" ]; then
+              echo "تشغيل تجريبي على برانش: ماتمش الرفع"
+            else
+              ok=0
+              for i in 1 2 3; do
+                git pull --rebase --autostash origin main || { git rebase --abort 2>/dev/null || true; }
+                if git push; then ok=1; break; fi
+                sleep 5
+              done
+              [ "$ok" = "1" ] || { echo "فشل الرفع بعد 3 محاولات"; exit 1; }
+            fi
+          fi
+      - name: تقرير الحالة
+        if: always()
+        run: |
+          if [ -f public-relations.json ]; then
+            echo "عدد المنشورات: $(python3 -c "import json;print(json.load(open('public-relations.json'))['count'])" 2>/dev/null || echo '?')"
+          fi
