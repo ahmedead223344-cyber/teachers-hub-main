@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T18:38:49.081Z",
+ "generatedAt": "2026-12-20T20:34:37.762Z",
  "sources": [
   {
    "id": "masrawy",
@@ -19,8 +19,8 @@
    "id": "taleem-alyoum",
    "name": "التعليم اليوم",
    "url": "https://taleemalyoum.com/",
-   "status": "empty",
-   "count": 0
+   "status": "ok",
+   "count": 25
   },
   {
    "id": "eltalim",
@@ -206,8 +206,8 @@
    "title": "تحديث انطلاق امتحانات البرمجة لطلاب الصف الأول الثانوي في 9 محافظات اليوم",
    "url": "https://edu-news.org/ar/news/2026-12-20/%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D8%B1%D9%85%D8%AC%D8%A9-%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D8%A7%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%88%D9%8A-%D9%81%D9%8A-9-%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7/",
    "date": null,
-   "image": null,
-   "excerpt": "",
+   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
+   "excerpt": "بدأ اليوم الأحد طلاب الصف الأول الثانوي في 9 محافظات أداء امتحان مادة البرمجة والذكاء الاصطناعي عبر منصة كيريو، وذلك بعد تأجيله من الأسبوع الماضي.",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -233,7 +233,7 @@
    "title": "تحديث التعليم العالي تفتح باب التقديم لبرنامج «بوصلة الابتكار» لطلاب الجامعات",
    "url": "https://edu-news.org/ar/news/2026-12-18/%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%8A-%D8%AA%D9%81%D8%AA%D8%AD-%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%AA%D9%82%D8%AF%D9%8A%D9%85-%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%C2%AB%D8%A8%D9%88%D8%B5%D9%84%D8%A9-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D9%83%D8%A7%D8%B1%C2%BB-%D9%84%D8%B7%D9%84/",
    "date": null,
-   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
+   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/4c7b24568decf8575fd9df3180c9b56220615a41-1672x941.jpg?w=1200&amp;h=628&amp;fit=crop&amp;q=90&amp;fm=jpg",
    "excerpt": "أعلنت وزارة التعليم العالي عن فتح باب التسجيل في برنامج «بوصلة الابتكار» لطلاب الفرقتين الأولى والثانية، بهدف تعزيز ثقافة ريادة الأعمال داخل الجامعات، وذلك حتى 20 ديسمبر الجاري.",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
@@ -278,8 +278,8 @@
    "title": "تحديث وزير التربية والتعليم يصدر قراراً بإعادة تسكين ستة وثلاثين معلماً مساعداً",
    "url": "https://edu-news.org/ar/news/2026-12-17/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D9%8A%D8%B5%D8%AF%D8%B1-%D9%82%D8%B1%D8%A7%D8%B1%D8%A7-%D8%A8%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AA%D8%B3%D9%83%D9%8A%D9%86-%D8%B3%D8%AA%D8%A9-%D9%88%D8%AB%D9%84%D8%A7%D8%AB%D9%8A%D9%86-%D9%85%D8%B9/",
    "date": null,
-   "image": null,
-   "excerpt": "",
+   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/c5c89de0500fcaac870b6e02742ca80589162d8e-1280x720.jpg?w=1200&amp;h=628&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.720&amp;fp-y=0.276&amp;q=90&amp;fm=jpg",
+   "excerpt": "أصدر وزير التربية والتعليم والتعليم الفني قراراً وزارياً يتضمن إعادة تسكين ستة وثلاثين معلماً مساعداً بالمديريات التعليمية المختلفة.",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -390,6 +390,15 @@
    "excerpt": "",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
+  },
+  {
+   "title": "القومى للمرأه يهنئ الدكتوره نور الجندى لفوزها بجائزة الدكتور محمد ربيع للبحث العلمى",
+   "url": "https://taleemalyoum.com/?p=60646",
+   "date": null,
+   "image": null,
+   "excerpt": "",
+   "source": "التعليم اليوم",
+   "sourceId": "taleem-alyoum"
   }
  ]
 }
