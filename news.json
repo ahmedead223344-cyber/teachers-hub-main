@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T14:40:52.048Z",
+ "generatedAt": "2026-12-22T16:40:13.787Z",
  "sources": [
   {
    "id": "masrawy",
@@ -19,8 +19,8 @@
    "id": "taleem-alyoum",
    "name": "التعليم اليوم",
    "url": "https://taleemalyoum.com/",
-   "status": "ok",
-   "count": 25
+   "status": "empty",
+   "count": 0
   },
   {
    "id": "eltalim",
@@ -278,8 +278,8 @@
    "title": "تحديث كلية البنات بجامعة عين شمس تبحث تعزيز التعاون الأكاديمي والبحثي مع جامعة سانتياغو دي كومبوستيلا",
    "url": "https://edu-news.org/ar/news/2026-12-19/%D9%83%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%A8%D9%86%D8%A7%D8%AA-%D8%A8%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%B9%D9%8A%D9%86-%D8%B4%D9%85%D8%B3-%D8%AA%D8%A8%D8%AD%D8%AB-%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A-%D9%88%D8%A7%D9%84%D8%A8/",
    "date": null,
-   "image": null,
-   "excerpt": "",
+   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/df1c0ef3080a5514b786f15ce6e54a9230c8485d-1800x1200.jpg?w=1200&amp;h=628&amp;fit=crop&amp;q=90&amp;fm=jpg",
+   "excerpt": "استضافت كلية البنات بجامعة عين شمس أستاذاً من جامعة سانتياغو دي كومبوستيلا الإسبانية لبحث سبل التعاون المشترك واستعراض فرص التمويل الدولية.",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -390,15 +390,6 @@
    "excerpt": "",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
-  },
-  {
-   "title": "جامعة حلوان التكنولوجية الدولية تُعلن جاهزيتها الكاملة لانطلاق امتحانات الفصل الدراسي الأول بمنظومة مؤسسية وتقنية متكاملة",
-   "url": "https://taleemalyoum.com/?p=60736",
-   "date": null,
-   "image": null,
-   "excerpt": "",
-   "source": "التعليم اليوم",
-   "sourceId": "taleem-alyoum"
   }
  ]
 }
