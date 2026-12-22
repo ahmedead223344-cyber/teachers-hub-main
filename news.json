@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T16:40:13.787Z",
+ "generatedAt": "2026-12-22T18:36:01.260Z",
  "sources": [
   {
    "id": "masrawy",
@@ -19,8 +19,8 @@
    "id": "taleem-alyoum",
    "name": "التعليم اليوم",
    "url": "https://taleemalyoum.com/",
-   "status": "empty",
-   "count": 0
+   "status": "ok",
+   "count": 25
   },
   {
    "id": "eltalim",
@@ -58,6 +58,15 @@
   }
  ],
  "items": [
+  {
+   "title": "8 توصيات لتنظيم أبحاث التعديل الجيني في مصر.. تعرف عليها",
+   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/22/3097898/8-%D8%AA%D9%88%D8%B5%D9%8A%D8%A7%D8%AA-%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%A3%D8%A8%D8%AD%D8%A7%D8%AB-%D8%A7%D9%84%D8%AA%D8%B9%D8%AF%D9%8A%D9%84-%D8%A7%D9%84%D8%AC%D9%8A%D9%86%D9%8A-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%AA%D8%B9%D8%B1%D9%81-%D8%B9%D9%84%D9%8A%D9%87%D8%A7#education-latestNews",
+   "date": "2026-12-22T00:00:00.000Z",
+   "image": "https://media.gemini.media/img/large/2026/12/22/2026_12_22_19_49_32_555.webp",
+   "excerpt": "أصدر مجلس أخلاقيات البحث العلمي بأكاديمية البحث العل والتكنولوجيا مجموعة من التوصيات لتنظيم أبحاث التعديل الجيني تضمنت إعداد ميثاق أخلاقي وطني واستكمال مشروع قانون السلامة الأحيائي | مصراوي",
+   "source": "مصراوي - التعليم",
+   "sourceId": "masrawy"
+  },
   {
    "title": "محظورات امتحانات نصف العام بجامعة الأزهر.. المحمول والتدخين والملابس غير",
    "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/22/3097811/%D9%85%D8%AD%D8%B8%D9%88%D8%B1%D8%A7%D8%AA-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D9%86%D8%B5%D9%81-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D8%A8%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1-%D8%A7%D9%84%D9%85%D8%AD%D9%85%D9%88%D9%84-%D9%88%D8%A7%D9%84%D8%AA%D8%AF%D8%AE%D9%8A%D9%86-%D9%88%D8%A7%D9%84%D9%85%D9%84%D8%A7%D8%A8%D8%B3-%D8%BA%D9%8A%D8%B1#education-latestNews",
@@ -158,13 +167,13 @@
    "sourceId": "masrawy"
   },
   {
-   "title": "آثار عين شمس تنظم ندوة علمية حول الأسرة والزواج والطلاق في مصر عبر العصور",
-   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/21/3096996/%D8%A2%D8%AB%D8%A7%D8%B1-%D8%B9%D9%8A%D9%86-%D8%B4%D9%85%D8%B3-%D8%AA%D9%86%D8%B8%D9%85-%D9%86%D8%AF%D9%88%D8%A9-%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AD%D9%88%D9%84-%D8%A7%D9%84%D8%A3%D8%B3%D8%B1%D8%A9-%D9%88%D8%A7%D9%84%D8%B2%D9%88%D8%A7%D8%AC-%D9%88%D8%A7%D9%84%D8%B7%D9%84%D8%A7%D9%82-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%B9%D8%A8%D8%B1-%D8%A7%D9%84%D8%B9%D8%B5%D9%88%D8%B1#education-latestNews",
-   "date": "2026-12-21T00:00:00.000Z",
-   "image": "https://media.gemini.media/img/large/2026/1/13/2026_1_13_0_21_16_681.webp",
-   "excerpt": "نظمت كلية الآثار بجامعة عين شمس ندوة علمية حول الأسرة والزواج والطلاق في التراث المصري عبر العصور بمشاركة نخبة من أساتذة الآثار والتاريخ والقانون والطب لمناقشة تطور العلاقات الأسري | مصراوي",
-   "source": "مصراوي - التعليم",
-   "sourceId": "masrawy"
+   "title": "تحديث الرئيس عبد الفتاح السيسي يوجه بالعمل نحو إنهاء نظام الفترات المسائية بجميع المدارس الحكومية",
+   "url": "https://edu-news.org/ar/news/2026-12-22/%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%81%D8%AA%D8%A7%D8%AD-%D8%A7%D9%84%D8%B3%D9%8A%D8%B3%D9%8A-%D9%8A%D9%88%D8%AC%D9%87-%D8%A8%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%86%D8%AD%D9%88-%D8%A5%D9%86%D9%87%D8%A7%D8%A1-%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D9%81%D8%AA%D8%B1%D8%A7%D8%AA/",
+   "date": null,
+   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/ef28553ea8c03969ee935ee3c0a87effb09c711c-1486x640.jpg?w=1200&amp;h=628&amp;fit=crop&amp;q=90&amp;fm=jpg",
+   "excerpt": "أعلن وزير التربية والتعليم خطة زمنية لإنهاء الفترات المسائية تدريجياً بالمدارس حتى 2029، وذلك بالتزامن مع توجيهات رئاسية بالتوسع في مدارس المتفوقين.",
+   "source": "أخبار التعليم",
+   "sourceId": "edu-news"
   },
   {
    "title": "تحديث الحكومة تستعرض مؤشرات التوسع في التعليم قبل الجامعي والعالي وزيادة المخصصات المالية",
@@ -287,8 +296,8 @@
    "title": "تحديث فتح النظام الإلكتروني لتسجيل مواد طلاب الطب البيطري المحولين بجامعة الزقازيق",
    "url": "https://edu-news.org/ar/news/2026-12-19/%D9%81%D8%AA%D8%AD-%D8%A7%D9%84%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D9%84%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-%D9%85%D9%88%D8%A7%D8%AF-%D8%B7%D9%84%D8%A7%D8%A8-%D8%A7%D9%84%D8%B7%D8%A8-%D8%A7%D9%84%D8%A8%D9%8A%D8%B7%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%AD%D9%88%D9%84%D9%8A%D9%86/",
    "date": null,
-   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
-   "excerpt": "استجابت قيادات جامعة الزقازيق لأزمة الطلاب المحولين لكلية الطب البيطري وأعادت فتح النظام الإلكتروني لتسجيل المواد قبل بدء الامتحانات.",
+   "image": null,
+   "excerpt": "",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -383,13 +392,13 @@
    "sourceId": "edu-news"
   },
   {
-   "title": "تحديث الأزهر يفتح باب تسجيل استمارات الشهادتين الابتدائية والإعدادية حتى 24 ديسمبر",
-   "url": "https://edu-news.org/ar/news/2026-12-17/%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1-%D9%8A%D9%81%D8%AA%D8%AD-%D8%A8%D8%A7%D8%A8-%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-%D8%A7%D8%B3%D8%AA%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B4%D9%87%D8%A7%D8%AF%D8%AA%D9%8A%D9%86-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF/",
+   "title": "التعليم اليوم تنشر تفاصيل توجيهات الرئيس لوزير التعليم.. 2029 نهاية الفترات المسائية بالمدارس الحكومية",
+   "url": "https://taleemalyoum.com/?p=60740",
    "date": null,
    "image": null,
    "excerpt": "",
-   "source": "أخبار التعليم",
-   "sourceId": "edu-news"
+   "source": "التعليم اليوم",
+   "sourceId": "taleem-alyoum"
   }
  ]
 }
