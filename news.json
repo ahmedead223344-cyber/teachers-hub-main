@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T16:38:41.630Z",
+ "generatedAt": "2026-12-23T18:36:48.733Z",
  "sources": [
   {
    "id": "masrawy",
@@ -19,8 +19,8 @@
    "id": "taleem-alyoum",
    "name": "التعليم اليوم",
    "url": "https://taleemalyoum.com/",
-   "status": "empty",
-   "count": 0
+   "status": "ok",
+   "count": 25
   },
   {
    "id": "eltalim",
@@ -206,7 +206,7 @@
    "title": "تحديث فريق هندسة المنصورة يحصد المركز الخامس في هاكاثون مدن مصر",
    "url": "https://edu-news.org/ar/news/2026-12-21/%D9%81%D8%B1%D9%8A%D9%82-%D9%87%D9%86%D8%AF%D8%B3%D8%A9-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9-%D9%8A%D8%AD%D8%B5%D8%AF-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3-%D9%81%D9%8A-%D9%87%D8%A7%D9%83%D8%A7%D8%AB%D9%88%D9%86-%D9%85%D8%AF%D9%86-%D9%85%D8%B5%D8%B1/",
    "date": null,
-   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
+   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/4b8fe391d0162fa756dcb11cb04789c59db7607f-1080x810.jpg?w=1080&amp;h=565&amp;fit=crop&amp;q=90&amp;fm=jpg",
    "excerpt": "حقق فريق طلابي من جامعة المنصورة المركز الخامس في هاكاثون مدن مصر، وحصل على منحة تمويلية لتطوير مشروعه التقني وتحويله إلى شركة ناشئة.",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
@@ -215,7 +215,7 @@
    "title": "تحديث إدراج الأكاديمية الدولية للهندسة وعلوم الإعلام ضمن التصنيف العربي للجامعات",
    "url": "https://edu-news.org/ar/news/2026-12-21/%D8%A5%D8%AF%D8%B1%D8%A7%D8%AC-%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9-%D9%84%D9%84%D9%87%D9%86%D8%AF%D8%B3%D8%A9-%D9%88%D8%B9%D9%84%D9%88%D9%85-%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85-%D8%B6%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D8%B5%D9%86%D9%8A%D9%81-%D8%A7/",
    "date": null,
-   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
+   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/60183557ebaa16b85ea301ce0aeebf11044324b0-1800x1350.jpg?w=1200&amp;h=628&amp;fit=crop&amp;q=90&amp;fm=jpg",
    "excerpt": "أُدرجت الأكاديمية الدولية للهندسة وعلوم الإعلام رسمياً في التصنيف العربي للجامعات لعام 2026 التابع لاتحاد الجامعات العربية.",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
@@ -390,6 +390,15 @@
    "excerpt": "",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
+  },
+  {
+   "title": "رفعت فياض يكتب : وزير شجاع ينتصر لأولياء الأمور بالمدارس الخاصة والدولية",
+   "url": "https://taleemalyoum.com/?p=60759",
+   "date": null,
+   "image": null,
+   "excerpt": "",
+   "source": "التعليم اليوم",
+   "sourceId": "taleem-alyoum"
   }
  ]
 }
