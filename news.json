@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T10:37:07.225Z",
+ "generatedAt": "2026-12-25T12:35:11.812Z",
  "sources": [
   {
    "id": "masrawy",
@@ -19,8 +19,8 @@
    "id": "taleem-alyoum",
    "name": "التعليم اليوم",
    "url": "https://taleemalyoum.com/",
-   "status": "ok",
-   "count": 1
+   "status": "empty",
+   "count": 0
   },
   {
    "id": "eltalim",
@@ -167,6 +167,15 @@
    "sourceId": "masrawy"
   },
   {
+   "title": "تحديث قطاع المعاهد الأزهرية يعلن جدول امتحانات الصف الثاني الإعدادي للفصل الدراسي الأول",
+   "url": "https://edu-news.org/ar/news/2026-12-25/%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D9%87%D8%AF-%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1%D9%8A%D8%A9-%D9%8A%D8%B9%D9%84%D9%86-%D8%AC%D8%AF%D9%88%D9%84-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF/",
+   "date": null,
+   "image": "https://edu-news.org/assets/img/share/share-default-ar.jpg",
+   "excerpt": "حدد قطاع المعاهد الأزهرية مواعيد اختبارات الفصل الدراسي الأول للصف الثاني الإعدادي، والتي تبدأ في 31 ديسمبر 2026 وتستمر حتى 6 يناير 2027.",
+   "source": "أخبار التعليم",
+   "sourceId": "edu-news"
+  },
+  {
    "title": "تحديث حركة تنقلات محدودة لمديري الإدارات التعليمية بقرار من محافظ الشرقية",
    "url": "https://edu-news.org/ar/news/2026-12-24/%D8%AD%D8%B1%D9%83%D8%A9-%D8%AA%D9%86%D9%82%D9%84%D8%A7%D8%AA-%D9%85%D8%AD%D8%AF%D9%88%D8%AF%D8%A9-%D9%84%D9%85%D8%AF%D9%8A%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D9%8A%D8%A9-%D8%A8%D9%82%D8%B1%D8%A7%D8%B1-%D9%85%D9%86-%D9%85%D8%AD%D8%A7%D9%81%D8%B8/",
    "date": null,
@@ -287,8 +296,8 @@
    "title": "تحديث وزير التعليم العالي يفتتح مدينة العلوم والتكنولوجيا لأبحاث وصناعة الإلكترونيات",
    "url": "https://edu-news.org/ar/news/2026-12-22/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%8A-%D9%8A%D9%81%D8%AA%D8%AA%D8%AD-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85-%D9%88%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7-%D9%84%D8%A3%D8%A8%D8%AD%D8%A7%D8%AB-%D9%88/",
    "date": null,
-   "image": "https://edu-news.org/assets/img/share/share-default-ar.jpg",
-   "excerpt": "افتتح وزير التعليم العالي والبحث العلمي مقر مدينة العلوم والتكنولوجيا لأبحاث وصناعة الإلكترونيات، وتفقد عدداً من المعامل البحثية والمنشآت التابعة للمعهد.",
+   "image": null,
+   "excerpt": "",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -381,24 +390,6 @@
    "excerpt": "",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
-  },
-  {
-   "title": "تحديث قرية الرزيقات بالأقصر تحتفي باليوم العالمي للغة العربية وتكرم مواهب «صدى القوافي»",
-   "url": "https://edu-news.org/ar/news/2026-12-19/%D9%82%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%B1%D8%B2%D9%8A%D9%82%D8%A7%D8%AA-%D8%A8%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1-%D8%AA%D8%AD%D8%AA%D9%81%D9%8A-%D8%A8%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A-%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%88%D8%AA%D9%83%D8%B1/",
-   "date": null,
-   "image": null,
-   "excerpt": "",
-   "source": "أخبار التعليم",
-   "sourceId": "edu-news"
-  },
-  {
-   "title": "مستشفى «500500» بجامعة القاهرة يحصد التقييم الذهبي للمستشفيات الخضراء واعتماد الهرم الأخضر",
-   "url": "https://taleemalyoum.com/%d9%85%d8%b3%d8%aa%d8%b4%d9%81%d9%89-500500-%d8%a8%d8%ac%d8%a7%d9%85%d8%b9%d8%a9-%d8%a7%d9%84%d9%82%d8%a7%d9%87%d8%b1%d8%a9-%d9%8a%d8%ad%d8%b5%d8%af-%d8%a7%d9%84%d8%aa%d9%82%d9%8a%d9%8a/",
-   "date": null,
-   "image": null,
-   "excerpt": "",
-   "source": "التعليم اليوم",
-   "sourceId": "taleem-alyoum"
   }
  ]
 }
