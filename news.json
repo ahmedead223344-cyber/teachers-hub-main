@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T14:24:56.796Z",
+ "generatedAt": "2026-12-26T16:26:28.273Z",
  "sources": [
   {
    "id": "masrawy",
@@ -19,8 +19,8 @@
    "id": "taleem-alyoum",
    "name": "التعليم اليوم",
    "url": "https://taleemalyoum.com/",
-   "status": "empty",
-   "count": 0
+   "status": "ok",
+   "count": 1
   },
   {
    "id": "eltalim",
@@ -224,8 +224,8 @@
    "title": "تحديث جامعة الدلتا التكنولوجية تشارك في جلسة تعريفية لمسابقة ريادة الأعمال الخضراء",
    "url": "https://edu-news.org/ar/news/2026-12-25/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%AF%D9%84%D8%AA%D8%A7-%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A9-%D8%AA%D8%B4%D8%A7%D8%B1%D9%83-%D9%81%D9%8A-%D8%AC%D9%84%D8%B3%D8%A9-%D8%AA%D8%B9%D8%B1%D9%8A%D9%81%D9%8A%D8%A9-%D9%84%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D8%A9-%D8%B1%D9%8A%D8%A7%D8%AF%D8%A9/",
    "date": null,
-   "image": "https://edu-news.org/assets/img/share/share-default-ar.jpg",
-   "excerpt": "شاركت جامعة الدلتا التكنولوجية في جلسة تعريفية افتراضية ضمن مسابقة ريادة الأعمال الخضراء بدعم من برنامج الأمم المتحدة الإنمائي.",
+   "image": null,
+   "excerpt": "",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -390,6 +390,15 @@
    "excerpt": "",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
+  },
+  {
+   "title": "مستشفى «500500» بجامعة القاهرة يحصد التقييم الذهبي للمستشفيات الخضراء واعتماد الهرم الأخضر",
+   "url": "https://taleemalyoum.com/%d9%85%d8%b3%d8%aa%d8%b4%d9%81%d9%89-500500-%d8%a8%d8%ac%d8%a7%d9%85%d8%b9%d8%a9-%d8%a7%d9%84%d9%82%d8%a7%d9%87%d8%b1%d8%a9-%d9%8a%d8%ad%d8%b5%d8%af-%d8%a7%d9%84%d8%aa%d9%82%d9%8a%d9%8a/",
+   "date": null,
+   "image": null,
+   "excerpt": "",
+   "source": "التعليم اليوم",
+   "sourceId": "taleem-alyoum"
   }
  ]
 }
