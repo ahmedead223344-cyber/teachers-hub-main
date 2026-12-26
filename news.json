@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T20:25:01.992Z",
+ "generatedAt": "2026-12-26T22:24:14.111Z",
  "sources": [
   {
    "id": "masrawy",
@@ -19,8 +19,8 @@
    "id": "taleem-alyoum",
    "name": "التعليم اليوم",
    "url": "https://taleemalyoum.com/",
-   "status": "ok",
-   "count": 1
+   "status": "empty",
+   "count": 0
   },
   {
    "id": "eltalim",
@@ -197,7 +197,7 @@
    "title": "تحديث قصر العيني يطور نموذج ذكاء اصطناعي لدعم علاج أمراض العمود الفقري",
    "url": "https://edu-news.org/ar/news/2026-12-26/%D9%82%D8%B5%D8%B1-%D8%A7%D9%84%D8%B9%D9%8A%D9%86%D9%8A-%D9%8A%D8%B7%D9%88%D8%B1-%D9%86%D9%85%D9%88%D8%B0%D8%AC-%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%84%D8%AF%D8%B9%D9%85-%D8%B9%D9%84%D8%A7%D8%AC-%D8%A3%D9%85%D8%B1%D8%A7%D8%B6-%D8%A7%D9%84%D8%B9%D9%85%D9%88%D8%AF-%D8%A7%D9%84/",
    "date": null,
-   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/c8c78c7467bbf08a01580110d921208bc6ff9562-1200x1600.jpg?w=1200&amp;h=628&amp;fit=crop&amp;q=90&amp;fm=jpg",
+   "image": "https://edu-news.org/assets/img/share/share-default-ar.jpg",
    "excerpt": "نجح معمل الذكاء الاصطناعي بقصر العيني في تطوير نموذج تنبؤي لنتائج علاج أمراض العمود الفقري بدقة بلغت 94.13% ونشره في مجلة دولية.",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
@@ -215,7 +215,7 @@
    "title": "تحديث جامعة القاهرة تفوز بجائزة إفريقية مرموقة لاستدامة الشراكات مع قطاع الصناعة",
    "url": "https://edu-news.org/ar/news/2026-12-25/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D8%AA%D9%81%D9%88%D8%B2-%D8%A8%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9-%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A9-%D9%85%D8%B1%D9%85%D9%88%D9%82%D8%A9-%D9%84%D8%A7%D8%B3%D8%AA%D8%AF%D8%A7%D9%85%D8%A9-%D8%A7%D9%84%D8%B4%D8%B1%D8%A7%D9%83%D8%A7%D8%AA-%D9%85/",
    "date": null,
-   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/0f1569ebaebd3739a40ef944701471adb2224f05-720x801.jpg?w=720&amp;h=377&amp;fit=crop&amp;q=90&amp;fm=jpg",
+   "image": "https://edu-news.org/assets/img/share/share-default-ar.jpg",
    "excerpt": "حصدت جامعة القاهرة جائزة استدامة الشراكات مع الصناعة لعام 2026 من مؤسسة Global Research Partnerships البريطانية، لتصبح الجامعة العربية الوحيدة الفائزة بهذه الجائزة.",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
@@ -233,7 +233,7 @@
    "title": "تحديث جامعة سوهاج تفتح باب التسجيل في مبادرة الرواد الرقميون للطلاب والخريجين",
    "url": "https://edu-news.org/ar/news/2026-12-25/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%B3%D9%88%D9%87%D8%A7%D8%AC-%D8%AA%D9%81%D8%AA%D8%AD-%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-%D9%81%D9%8A-%D9%85%D8%A8%D8%A7%D8%AF%D8%B1%D8%A9-%D8%A7%D9%84%D8%B1%D9%88%D8%A7%D8%AF-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D9%88%D9%86-%D9%84%D9%84%D8%B7%D9%84%D8%A7/",
    "date": null,
-   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/f6fb2651c43a8e725906242b929aef71f64169b7-1000x1000.jpg?w=1000&amp;h=524&amp;fit=crop&amp;q=90&amp;fm=jpg",
+   "image": "https://edu-news.org/assets/img/share/share-default-ar.jpg",
    "excerpt": "أعلنت جامعة سوهاج عن فتح باب التسجيل في مبادرة الرواد الرقميون التي تنفذ بالتعاون مع وزارة الاتصالات وتكنولوجيا المعلومات برعاية رئاسية.",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
@@ -390,15 +390,6 @@
    "excerpt": "",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
-  },
-  {
-   "title": "مستشفى «500500» بجامعة القاهرة يحصد التقييم الذهبي للمستشفيات الخضراء واعتماد الهرم الأخضر",
-   "url": "https://taleemalyoum.com/%d9%85%d8%b3%d8%aa%d8%b4%d9%81%d9%89-500500-%d8%a8%d8%ac%d8%a7%d9%85%d8%b9%d8%a9-%d8%a7%d9%84%d9%82%d8%a7%d9%87%d8%b1%d8%a9-%d9%8a%d8%ad%d8%b5%d8%af-%d8%a7%d9%84%d8%aa%d9%82%d9%8a%d9%8a/",
-   "date": null,
-   "image": null,
-   "excerpt": "",
-   "source": "التعليم اليوم",
-   "sourceId": "taleem-alyoum"
   }
  ]
 }
