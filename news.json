@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T00:36:45.906Z",
+ "generatedAt": "2026-12-26T02:37:28.631Z",
  "sources": [
   {
    "id": "masrawy",
@@ -26,9 +26,8 @@
    "id": "eltalim",
    "name": "بوابة التعليم",
    "url": "https://www.eltalim.com/",
-   "status": "unreachable",
-   "count": 0,
-   "note": "HTTP 525"
+   "status": "empty",
+   "count": 0
   },
   {
    "id": "moe",
@@ -180,8 +179,8 @@
    "title": "تحديث أكاديمية الشرطة تنظم الملتقى الثامن للتعايش بمشاركة طلاب خمس جامعات مصرية",
    "url": "https://edu-news.org/ar/news/2026-12-25/%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D8%B1%D8%B7%D8%A9-%D8%AA%D9%86%D8%B8%D9%85-%D8%A7%D9%84%D9%85%D9%84%D8%AA%D9%82%D9%89-%D8%A7%D9%84%D8%AB%D8%A7%D9%85%D9%86-%D9%84%D9%84%D8%AA%D8%B9%D8%A7%D9%8A%D8%B4-%D8%A8%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-%D8%B7%D9%84%D8%A7%D8%A8-%D8%AE%D9%85%D8%B3/",
    "date": null,
-   "image": null,
-   "excerpt": "",
+   "image": "https://edu-news.org/assets/img/share/share-default-ar.jpg",
+   "excerpt": "نظمت وزارة الداخلية الملتقى الثامن لبرنامج التعايش بداخل أكاديمية الشرطة بمشاركة طلاب من خمس جامعات مصرية لتعريفهم بمنظومة العمل الشرطي.",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -198,8 +197,8 @@
    "title": "تحديث حركة تنقلات محدودة لمديري الإدارات التعليمية بقرار من محافظ الشرقية",
    "url": "https://edu-news.org/ar/news/2026-12-24/%D8%AD%D8%B1%D9%83%D8%A9-%D8%AA%D9%86%D9%82%D9%84%D8%A7%D8%AA-%D9%85%D8%AD%D8%AF%D9%88%D8%AF%D8%A9-%D9%84%D9%85%D8%AF%D9%8A%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D9%8A%D8%A9-%D8%A8%D9%82%D8%B1%D8%A7%D8%B1-%D9%85%D9%86-%D9%85%D8%AD%D8%A7%D9%81%D8%B8/",
    "date": null,
-   "image": null,
-   "excerpt": "",
+   "image": "https://edu-news.org/assets/img/share/share-default-ar.jpg",
+   "excerpt": "أصدر محافظ الشرقية قراراً بتنقلات محدودة بين مديري الإدارات التعليمية بهدف تحسين أداء العمل وضبط المنظومة.",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -207,8 +206,8 @@
    "title": "تحديث تفاصيل مصروفات وقواعد التقديم الإلكتروني للمدارس المصرية الألمانية حتى منتصف يناير",
    "url": "https://edu-news.org/ar/news/2026-12-24/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D9%85%D8%B5%D8%B1%D9%88%D9%81%D8%A7%D8%AA-%D9%88%D9%82%D9%88%D8%A7%D8%B9%D8%AF-%D8%A7%D9%84%D8%AA%D9%82%D8%AF%D9%8A%D9%85-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D9%84%D9%84%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3/",
    "date": null,
-   "image": null,
-   "excerpt": "",
+   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/35943d09fbe31ca6b18d4308b94d9220ceb479d1-1800x1440.jpg?w=1200&amp;h=628&amp;fit=crop&amp;q=90&amp;fm=jpg",
+   "excerpt": "أعلنت وزارة التربية والتعليم والتعليم الفني تفاصيل المصروفات الدراسية وقواعد التقديم الإلكتروني لفرعي المدارس المصرية الألمانية بأكتوبر والكيان سيتي.",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -243,8 +242,8 @@
    "title": "تحديث أستاذ بقسم اللغة العربية بجامعة الفيوم يحصد المركز الأول بجائزة الشارقة",
    "url": "https://edu-news.org/ar/news/2026-12-24/%D8%A3%D8%B3%D8%AA%D8%A7%D8%B0-%D8%A8%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A8%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D9%81%D9%8A%D9%88%D9%85-%D9%8A%D8%AD%D8%B5%D8%AF-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D8%A8%D8%AC%D8%A7/",
    "date": null,
-   "image": null,
-   "excerpt": "",
+   "image": "https://edu-news.org/assets/img/share/share-default-ar.jpg",
+   "excerpt": "حصل باحث من جامعة الفيوم على المركز الأول في الدورة السادسة لجائزة الشارقة لنقد الشعر العربي عن بحثه في تحولات اللغة الشعرية.",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
