@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T00:38:41Z",
+ "generatedAt": "2026-12-27T22:27:45Z",
  "source": "free-arabic-courses",
  "counts": {
   "total": 30
@@ -18,7 +18,7 @@
    "cert": null,
    "lang": "ar",
    "status": "ok",
-   "checkedAt": "2026-12-26T00:38:41Z"
+   "checkedAt": "2026-12-27T22:27:45Z"
   },
   {
    "id": "f-52f437a2",
@@ -32,8 +32,8 @@
    ],
    "cert": null,
    "lang": "ar",
-   "status": "unreachable",
-   "checkedAt": "2026-12-26T00:38:41Z"
+   "status": "ok",
+   "checkedAt": "2026-12-27T22:27:45Z"
   },
   {
    "id": "f-431ec5dd",
@@ -47,8 +47,8 @@
    ],
    "cert": null,
    "lang": "ar",
-   "status": "unreachable",
-   "checkedAt": "2026-12-26T00:38:41Z"
+   "status": "ok",
+   "checkedAt": "2026-12-27T22:27:45Z"
   },
   {
    "id": "f-a5cfcd2e",
@@ -63,7 +63,7 @@
    "cert": null,
    "lang": "ar",
    "status": "ok",
-   "checkedAt": "2026-12-26T00:38:41Z"
+   "checkedAt": "2026-12-27T22:27:45Z"
   },
   {
    "id": "f-63ade07b",
@@ -77,23 +77,8 @@
    ],
    "cert": null,
    "lang": "ar",
-   "status": "unreachable",
-   "checkedAt": "2026-12-26T00:38:41Z"
-  },
-  {
-   "id": "f-0f6f0e2f",
-   "title": "تَأْهِيْلُ مُعَلِّمِي الْعَرَبِيَّةِ لِغَيْرِ النَّاطِقِيْنَ بِهَا",
-   "provider": "رواق",
-   "url": "https://rwaq.org/course/arabiclanguageskills5/",
-   "category": "تعليم",
-   "audience": [
-    "teachers",
-    "students"
-   ],
-   "cert": null,
-   "lang": "ar",
-   "status": "unreachable",
-   "checkedAt": "2026-12-26T00:38:41Z"
+   "status": "ok",
+   "checkedAt": "2026-12-27T22:27:45Z"
   },
   {
    "id": "f-f6cb0c83",
@@ -108,7 +93,37 @@
    "cert": null,
    "lang": "ar",
    "status": "ok",
-   "checkedAt": "2026-12-26T00:38:41Z"
+   "checkedAt": "2026-12-27T22:27:45Z"
+  },
+  {
+   "id": "f-325fb363",
+   "title": "ممارسات تطبيقات الذكاء الاصطناعي في التعليم",
+   "provider": "رواق",
+   "url": "https://rwaq.org/course/course-v1-rwaq-1501-2026/",
+   "category": "تعليم",
+   "audience": [
+    "teachers",
+    "students"
+   ],
+   "cert": null,
+   "lang": "ar",
+   "status": "ok",
+   "checkedAt": "2026-12-27T22:27:45Z"
+  },
+  {
+   "id": "f-987e15e3",
+   "title": "تطبيقات جوجل التعليمية",
+   "provider": "رواق",
+   "url": "https://rwaq.org/course/googleappstutorials3/",
+   "category": "تعليم",
+   "audience": [
+    "teachers",
+    "students"
+   ],
+   "cert": null,
+   "lang": "ar",
+   "status": "ok",
+   "checkedAt": "2026-12-27T22:27:45Z"
   },
   {
    "id": "f-464ab076",
@@ -121,8 +136,8 @@
    ],
    "cert": null,
    "lang": "ar",
-   "status": "unreachable",
-   "checkedAt": "2026-12-26T00:38:41Z"
+   "status": "ok",
+   "checkedAt": "2026-12-27T22:27:45Z"
   },
   {
    "id": "f-11f543ac",
@@ -136,7 +151,21 @@
    "cert": null,
    "lang": "ar",
    "status": "ok",
-   "checkedAt": "2026-12-26T00:38:41Z"
+   "checkedAt": "2026-12-27T22:27:45Z"
+  },
+  {
+   "id": "f-cd272bfc",
+   "title": "مدخل إلى تاريخ الأندلس، الفردوس المفقود",
+   "provider": "رواق",
+   "url": "https://rwaq.org/course/course-v1-rwaq-202-2026/",
+   "category": "تاريخ وثقافة",
+   "audience": [
+    "students"
+   ],
+   "cert": null,
+   "lang": "ar",
+   "status": "ok",
+   "checkedAt": "2026-12-27T22:27:45Z"
   },
   {
    "id": "f-72cf38b5",
@@ -149,8 +178,8 @@
    ],
    "cert": null,
    "lang": "ar",
-   "status": "unreachable",
-   "checkedAt": "2026-12-26T00:38:41Z"
+   "status": "ok",
+   "checkedAt": "2026-12-27T22:27:45Z"
   },
   {
    "id": "f-719d1943",
@@ -163,8 +192,8 @@
    ],
    "cert": null,
    "lang": "ar",
-   "status": "ok",
-   "checkedAt": "2026-12-26T00:38:41Z"
+   "status": "unreachable",
+   "checkedAt": "2026-12-27T22:27:45Z"
   },
   {
    "id": "f-bb64c5ed",
@@ -177,8 +206,8 @@
    ],
    "cert": null,
    "lang": "ar",
-   "status": "unreachable",
-   "checkedAt": "2026-12-26T00:38:41Z"
+   "status": "ok",
+   "checkedAt": "2026-12-27T22:27:45Z"
   },
   {
    "id": "f-e3965c7b",
@@ -192,7 +221,7 @@
    "cert": null,
    "lang": "ar",
    "status": "ok",
-   "checkedAt": "2026-12-26T00:38:41Z"
+   "checkedAt": "2026-12-27T22:27:45Z"
   },
   {
    "id": "f-63c2812e",
@@ -206,7 +235,7 @@
    "cert": null,
    "lang": "ar",
    "status": "ok",
-   "checkedAt": "2026-12-26T00:38:41Z"
+   "checkedAt": "2026-12-27T22:27:45Z"
   },
   {
    "id": "f-79b9076f",
@@ -220,7 +249,7 @@
    "cert": null,
    "lang": "ar",
    "status": "ok",
-   "checkedAt": "2026-12-26T00:38:41Z"
+   "checkedAt": "2026-12-27T22:27:45Z"
   },
   {
    "id": "f-523f603d",
@@ -234,7 +263,7 @@
    "cert": null,
    "lang": "ar",
    "status": "ok",
-   "checkedAt": "2026-12-26T00:38:41Z"
+   "checkedAt": "2026-12-27T22:27:45Z"
   },
   {
    "id": "f-e9284560",
@@ -248,7 +277,7 @@
    "cert": null,
    "lang": "ar",
    "status": "ok",
-   "checkedAt": "2026-12-26T00:38:41Z"
+   "checkedAt": "2026-12-27T22:27:45Z"
   },
   {
    "id": "f-c4524cad",
@@ -262,13 +291,13 @@
    "cert": null,
    "lang": "ar",
    "status": "ok",
-   "checkedAt": "2026-12-26T00:38:41Z"
+   "checkedAt": "2026-12-27T22:27:45Z"
   },
   {
-   "id": "f-cfcfdb2a",
-   "title": "التفكير الحاسوبي",
+   "id": "f-66f0b77a",
+   "title": "الذكاء الاصطناعي التوليدي للجميع: تطبيقات عملية باستخدام copilot و ChatGPT",
    "provider": "رواق",
-   "url": "https://rwaq.org/course/computational-thinking/",
+   "url": "https://rwaq.org/course/gai/",
    "category": "تكنولوجيا",
    "audience": [
     "students"
@@ -276,7 +305,7 @@
    "cert": null,
    "lang": "ar",
    "status": "ok",
-   "checkedAt": "2026-12-26T00:38:41Z"
+   "checkedAt": "2026-12-27T22:27:45Z"
   },
   {
    "id": "f-59c1491d",
@@ -289,8 +318,8 @@
    ],
    "cert": null,
    "lang": "ar",
-   "status": "unreachable",
-   "checkedAt": "2026-12-26T00:38:41Z"
+   "status": "ok",
+   "checkedAt": "2026-12-27T22:27:45Z"
   },
   {
    "id": "f-ab7d8e24",
@@ -304,21 +333,7 @@
    "cert": null,
    "lang": "ar",
    "status": "ok",
-   "checkedAt": "2026-12-26T00:38:41Z"
-  },
-  {
-   "id": "f-e7b810bc",
-   "title": "علم البديع",
-   "provider": "رواق",
-   "url": "https://rwaq.org/course/albadea2/",
-   "category": "لغات",
-   "audience": [
-    "students"
-   ],
-   "cert": null,
-   "lang": "ar",
-   "status": "ok",
-   "checkedAt": "2026-12-26T00:38:41Z"
+   "checkedAt": "2026-12-27T22:27:45Z"
   },
   {
    "id": "f-c04d37a5",
@@ -331,14 +346,14 @@
    ],
    "cert": null,
    "lang": "ar",
-   "status": "unreachable",
-   "checkedAt": "2026-12-26T00:38:41Z"
+   "status": "ok",
+   "checkedAt": "2026-12-27T22:27:45Z"
   },
   {
-   "id": "f-c89af3b2",
-   "title": "التجارة الإلكترونية",
+   "id": "f-577e9bab",
+   "title": "لقاء تعريفي عن الرخصة الشاملة لريادة الأعمال - بث مباشر",
    "provider": "رواق",
-   "url": "https://rwaq.org/course/course-v1-rwaq-206-2022/",
+   "url": "https://rwaq.org/course/course-v1-ilfen-1448-2026/",
    "category": "إدارة وريادة",
    "audience": [
     "students"
@@ -346,13 +361,13 @@
    "cert": null,
    "lang": "ar",
    "status": "ok",
-   "checkedAt": "2026-12-26T00:38:41Z"
+   "checkedAt": "2026-12-27T22:27:45Z"
   },
   {
-   "id": "f-df9b1c31",
-   "title": "التطوع والإستدامة - مفاهيم وأُطر",
+   "id": "f-e8fd86ed",
+   "title": "التطوع والإستدامة - أدوات ومنهجيات",
    "provider": "رواق",
-   "url": "https://rwaq.org/course/volunteer-sustainabilityconcept/",
+   "url": "https://rwaq.org/course/volunteer-sustainabilitytools/",
    "category": "تطوير ذاتي",
    "audience": [
     "students"
@@ -360,13 +375,13 @@
    "cert": null,
    "lang": "ar",
    "status": "ok",
-   "checkedAt": "2026-12-26T00:38:41Z"
+   "checkedAt": "2026-12-27T22:27:45Z"
   },
   {
-   "id": "f-047f932e",
-   "title": "إنترنت الأشياء",
+   "id": "f-cfcfdb2a",
+   "title": "التفكير الحاسوبي",
    "provider": "رواق",
-   "url": "https://rwaq.org/course/course-v1-monshaat-m102-2026/",
+   "url": "https://rwaq.org/course/computational-thinking/",
    "category": "تكنولوجيا",
    "audience": [
     "students"
@@ -374,7 +389,7 @@
    "cert": null,
    "lang": "ar",
    "status": "ok",
-   "checkedAt": "2026-12-26T00:38:41Z"
+   "checkedAt": "2026-12-27T22:27:45Z"
   },
   {
    "id": "f-d79b4a16",
@@ -388,7 +403,7 @@
    "cert": null,
    "lang": "ar",
    "status": "ok",
-   "checkedAt": "2026-12-26T00:38:41Z"
+   "checkedAt": "2026-12-27T22:27:45Z"
   },
   {
    "id": "f-f44e4bbf",
@@ -402,13 +417,13 @@
    "cert": null,
    "lang": "ar",
    "status": "ok",
-   "checkedAt": "2026-12-26T00:38:41Z"
+   "checkedAt": "2026-12-27T22:27:45Z"
   },
   {
-   "id": "f-a3ff3642",
-   "title": "Payment Course R2.0.0 - Rerun",
+   "id": "f-83c3b558",
+   "title": "قدرات الجامعيين",
    "provider": "رواق",
-   "url": "https://rwaq.org/course/course-v1-tor2-0-0rerun/",
+   "url": "https://rwaq.org/course/academic_test2/",
    "category": "أخرى",
    "audience": [
     "students"
@@ -416,21 +431,7 @@
    "cert": null,
    "lang": "ar",
    "status": "ok",
-   "checkedAt": "2026-12-26T00:38:41Z"
-  },
-  {
-   "id": "f-4094aaca",
-   "title": "التطوع والتواصل",
-   "provider": "رواق",
-   "url": "https://rwaq.org/course/course-v1-hrsd-v101-2026/",
-   "category": "تطوير ذاتي",
-   "audience": [
-    "students"
-   ],
-   "cert": null,
-   "lang": "ar",
-   "status": "ok",
-   "checkedAt": "2026-12-26T00:38:41Z"
+   "checkedAt": "2026-12-27T22:27:45Z"
   }
  ]
 }
