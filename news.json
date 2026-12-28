@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T10:44:29.952Z",
+ "generatedAt": "2026-12-28T12:44:08.660Z",
  "sources": [
   {
    "id": "masrawy",
@@ -26,9 +26,8 @@
    "id": "eltalim",
    "name": "بوابة التعليم",
    "url": "https://www.eltalim.com/",
-   "status": "unreachable",
-   "count": 0,
-   "note": "HTTP 503"
+   "status": "empty",
+   "count": 0
   },
   {
    "id": "moe",
@@ -168,6 +167,42 @@
    "sourceId": "masrawy"
   },
   {
+   "title": "تحديث التعليم العالي تعلن حصاد 2026 وتفتح باب التقديم لبرنامج علماء المستقبل",
+   "url": "https://edu-news.org/ar/news/2026-12-28/%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%8A-%D8%AA%D8%B9%D9%84%D9%86-%D8%AD%D8%B5%D8%A7%D8%AF-2026-%D9%88%D8%AA%D9%81%D8%AA%D8%AD-%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%AA%D9%82%D8%AF%D9%8A%D9%85-%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%B9%D9%84%D9%85%D8%A7/",
+   "date": null,
+   "image": "https://edu-news.org/assets/img/share/share-default-ar.jpg",
+   "excerpt": "أعلنت وزارة التعليم العالي عن إيفاد 571 باحثاً خلال عام 2026، مع فتح باب التقدم لبرنامج علماء المستقبل حتى منتصف فبراير المقبل.",
+   "source": "أخبار التعليم",
+   "sourceId": "edu-news"
+  },
+  {
+   "title": "تحديث طلاب الصفوف الثالث والرابع والخامس الابتدائي بالأزهر يؤدون امتحان اللغة العربية اليوم",
+   "url": "https://edu-news.org/ar/news/2026-12-28/%D8%B7%D9%84%D8%A7%D8%A8-%D8%A7%D9%84%D8%B5%D9%81%D9%88%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D9%88%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D9%88%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D8%A8%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1-%D9%8A%D8%A4%D8%AF%D9%88%D9%86-%D8%A7/",
+   "date": null,
+   "image": "https://edu-news.org/assets/img/share/share-default-ar.jpg",
+   "excerpt": "يخوض تلاميذ الصفوف الثالث والرابع والخامس الابتدائي بالمعاهد الأزهرية اليوم الإثنين امتحانات الفصل الدراسي الأول في مادة اللغة العربية والخط والإملاء.",
+   "source": "أخبار التعليم",
+   "sourceId": "edu-news"
+  },
+  {
+   "title": "تحديث توجيهات حكومية برفع درجة الاستعداد لامتحانات الفصل الدراسي الأول لصفوف النقل والشهادة الإعدادية",
+   "url": "https://edu-news.org/ar/news/2026-12-28/%D8%AA%D9%88%D8%AC%D9%8A%D9%87%D8%A7%D8%AA-%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9-%D8%A8%D8%B1%D9%81%D8%B9-%D8%AF%D8%B1%D8%AC%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B9%D8%AF%D8%A7%D8%AF-%D9%84%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D9%81%D8%B5%D9%84-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A-%D8%A7/",
+   "date": null,
+   "image": "https://edu-news.org/assets/img/share/share-default-ar.jpg",
+   "excerpt": "وجهت المديريات التعليمية بضرورة استكمال التجهيزات للجان الامتحانية لصفوف النقل والشهادة الإعدادية، استعداداً لانطلاق اختبارات نصف العام الدراسي 2026/2027.",
+   "source": "أخبار التعليم",
+   "sourceId": "edu-news"
+  },
+  {
+   "title": "تحديث سيرا للتعليم تستهدف الاستحواذ الكامل على ذراعها التعليمية في المملكة العربية السعودية",
+   "url": "https://edu-news.org/ar/news/2026-12-27/%D8%B3%D9%8A%D8%B1%D8%A7-%D9%84%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%AA%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AD%D9%88%D8%A7%D8%B0-%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84-%D8%B9%D9%84%D9%89-%D8%B0%D8%B1%D8%A7%D8%B9%D9%87%D8%A7-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D9%8A%D8%A9-%D9%81%D9%8A/",
+   "date": null,
+   "image": "https://edu-news.org/assets/img/share/share-default-ar.jpg",
+   "excerpt": "وافق مجلس إدارة شركة سيرا للتعليم على الاستحواذ على الحصة المتبقية في شركتها التابعة بالسعودية، في خطوة تهدف لتعزيز توسعها الدولي.",
+   "source": "أخبار التعليم",
+   "sourceId": "edu-news"
+  },
+  {
    "title": "تحديث وزارة التربية تؤكد عدم تمديد إجازة منتصف العام 2027",
    "url": "https://edu-news.org/ar/news/2026-12-27/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%AA%D8%A4%D9%83%D8%AF-%D8%B9%D8%AF%D9%85-%D8%AA%D9%85%D8%AF%D9%8A%D8%AF-%D8%A5%D8%AC%D8%A7%D8%B2%D8%A9-%D9%85%D9%86%D8%AA%D8%B5%D9%81-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-2027/",
    "date": null,
@@ -261,8 +296,8 @@
    "title": "تحديث انطلاق امتحانات الفصل الدراسي الأول لصفوف النقل الابتدائي الأزهري بالشرقية",
    "url": "https://edu-news.org/ar/news/2026-12-25/%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D9%81%D8%B5%D9%84-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D9%84%D8%B5%D9%81%D9%88%D9%81-%D8%A7%D9%84%D9%86%D9%82%D9%84-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D8%A7%D9%84/",
    "date": null,
-   "image": "https://edu-news.org/assets/img/share/share-default-ar.jpg",
-   "excerpt": "تبدأ غدًا السبت امتحانات الفصل الدراسي الأول لطلاب صفوف النقل بالمرحلة الابتدائية بمعاهد منطقة الشرقية الأزهرية للعام الدراسي 2026/2027.",
+   "image": null,
+   "excerpt": "",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -270,8 +305,8 @@
    "title": "تحديث أكاديمية الشرطة تنظم الملتقى الثامن للتعايش بمشاركة طلاب خمس جامعات مصرية",
    "url": "https://edu-news.org/ar/news/2026-12-25/%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D8%B1%D8%B7%D8%A9-%D8%AA%D9%86%D8%B8%D9%85-%D8%A7%D9%84%D9%85%D9%84%D8%AA%D9%82%D9%89-%D8%A7%D9%84%D8%AB%D8%A7%D9%85%D9%86-%D9%84%D9%84%D8%AA%D8%B9%D8%A7%D9%8A%D8%B4-%D8%A8%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-%D8%B7%D9%84%D8%A7%D8%A8-%D8%AE%D9%85%D8%B3/",
    "date": null,
-   "image": "https://edu-news.org/assets/img/share/share-default-ar.jpg",
-   "excerpt": "نظمت وزارة الداخلية الملتقى الثامن لبرنامج التعايش بداخل أكاديمية الشرطة بمشاركة طلاب من خمس جامعات مصرية لتعريفهم بمنظومة العمل الشرطي.",
+   "image": null,
+   "excerpt": "",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -279,8 +314,8 @@
    "title": "تحديث قطاع المعاهد الأزهرية يعلن جدول امتحانات الصف الثاني الإعدادي للفصل الدراسي الأول",
    "url": "https://edu-news.org/ar/news/2026-12-25/%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D9%87%D8%AF-%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1%D9%8A%D8%A9-%D9%8A%D8%B9%D9%84%D9%86-%D8%AC%D8%AF%D9%88%D9%84-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF/",
    "date": null,
-   "image": "https://edu-news.org/assets/img/share/share-default-ar.jpg",
-   "excerpt": "حدد قطاع المعاهد الأزهرية مواعيد اختبارات الفصل الدراسي الأول للصف الثاني الإعدادي، والتي تبدأ في 31 ديسمبر 2026 وتستمر حتى 6 يناير 2027.",
+   "image": null,
+   "excerpt": "",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -288,8 +323,8 @@
    "title": "تحديث حركة تنقلات محدودة لمديري الإدارات التعليمية بقرار من محافظ الشرقية",
    "url": "https://edu-news.org/ar/news/2026-12-24/%D8%AD%D8%B1%D9%83%D8%A9-%D8%AA%D9%86%D9%82%D9%84%D8%A7%D8%AA-%D9%85%D8%AD%D8%AF%D9%88%D8%AF%D8%A9-%D9%84%D9%85%D8%AF%D9%8A%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D9%8A%D8%A9-%D8%A8%D9%82%D8%B1%D8%A7%D8%B1-%D9%85%D9%86-%D9%85%D8%AD%D8%A7%D9%81%D8%B8/",
    "date": null,
-   "image": "https://edu-news.org/assets/img/share/share-default-ar.jpg",
-   "excerpt": "أصدر محافظ الشرقية قراراً بتنقلات محدودة بين مديري الإدارات التعليمية بهدف تحسين أداء العمل وضبط المنظومة.",
+   "image": null,
+   "excerpt": "",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -350,42 +385,6 @@
   {
    "title": "تحديث جامعة العاصمة تحصد المركز الأول في الأنشطة الطلابية للعام الثاني على التوالي",
    "url": "https://edu-news.org/ar/news/2026-12-23/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D8%B5%D9%85%D8%A9-%D8%AA%D8%AD%D8%B5%D8%AF-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%A7%D9%84%D8%B7%D9%84%D8%A7%D8%A8%D9%8A%D8%A9-%D9%84%D9%84%D8%B9%D8%A7%D9%85-%D8%A7%D9%84/",
-   "date": null,
-   "image": null,
-   "excerpt": "",
-   "source": "أخبار التعليم",
-   "sourceId": "edu-news"
-  },
-  {
-   "title": "تحديث وفد قطاع المعاهد الأزهرية يتابع تطوير منظومة التوجيه الفني بكفر الشيخ",
-   "url": "https://edu-news.org/ar/news/2026-12-23/%D9%88%D9%81%D8%AF-%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D9%87%D8%AF-%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1%D9%8A%D8%A9-%D9%8A%D8%AA%D8%A7%D8%A8%D8%B9-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%AA%D9%88%D8%AC%D9%8A%D9%87-%D8%A7%D9%84%D9%81%D9%86%D9%8A-%D8%A8/",
-   "date": null,
-   "image": null,
-   "excerpt": "",
-   "source": "أخبار التعليم",
-   "sourceId": "edu-news"
-  },
-  {
-   "title": "تحديث خطط لإنشاء 27 جامعة تكنولوجية بحلول 2030 لتعزيز تنافسية الخريجين",
-   "url": "https://edu-news.org/ar/news/2026-12-23/%D8%AE%D8%B7%D8%B7-%D9%84%D8%A5%D9%86%D8%B4%D8%A7%D8%A1-27-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A9-%D8%A8%D8%AD%D9%84%D9%88%D9%84-2030-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%AA%D9%86%D8%A7%D9%81%D8%B3%D9%8A%D8%A9-%D8%A7%D9%84%D8%AE%D8%B1/",
-   "date": null,
-   "image": null,
-   "excerpt": "",
-   "source": "أخبار التعليم",
-   "sourceId": "edu-news"
-  },
-  {
-   "title": "تحديث جامعة قناة السويس تكرم 176 طالباً وطالبة من أبناء العاملين وأعضاء هيئة التدريس",
-   "url": "https://edu-news.org/ar/news/2026-12-23/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D9%82%D9%86%D8%A7%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3-%D8%AA%D9%83%D8%B1%D9%85-176-%D8%B7%D8%A7%D9%84%D8%A8%D8%A7-%D9%88%D8%B7%D8%A7%D9%84%D8%A8%D8%A9-%D9%85%D9%86-%D8%A3%D8%A8%D9%86%D8%A7%D8%A1-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D9%84%D9%8A%D9%86-%D9%88%D8%A3/",
-   "date": null,
-   "image": null,
-   "excerpt": "",
-   "source": "أخبار التعليم",
-   "sourceId": "edu-news"
-  },
-  {
-   "title": "تحديث التعليم تحسم الجدل وتعفي المعلمين ذوي الهمم من التدريب العسكري",
-   "url": "https://edu-news.org/ar/news/2026-12-23/%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%AA%D8%AD%D8%B3%D9%85-%D8%A7%D9%84%D8%AC%D8%AF%D9%84-%D9%88%D8%AA%D8%B9%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%85%D9%8A%D9%86-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D9%87%D9%85%D9%85-%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D8%A7%D9%84%D8%B9%D8%B3%D9%83/",
    "date": null,
    "image": null,
    "excerpt": "",
