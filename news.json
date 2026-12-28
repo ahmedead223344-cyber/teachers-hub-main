@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T08:53:01.435Z",
+ "generatedAt": "2026-12-28T10:44:29.952Z",
  "sources": [
   {
    "id": "masrawy",
@@ -26,8 +26,9 @@
    "id": "eltalim",
    "name": "بوابة التعليم",
    "url": "https://www.eltalim.com/",
-   "status": "empty",
-   "count": 0
+   "status": "unreachable",
+   "count": 0,
+   "note": "HTTP 503"
   },
   {
    "id": "moe",
@@ -170,8 +171,8 @@
    "title": "تحديث وزارة التربية تؤكد عدم تمديد إجازة منتصف العام 2027",
    "url": "https://edu-news.org/ar/news/2026-12-27/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%AA%D8%A4%D9%83%D8%AF-%D8%B9%D8%AF%D9%85-%D8%AA%D9%85%D8%AF%D9%8A%D8%AF-%D8%A5%D8%AC%D8%A7%D8%B2%D8%A9-%D9%85%D9%86%D8%AA%D8%B5%D9%81-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-2027/",
    "date": null,
-   "image": null,
-   "excerpt": "",
+   "image": "https://edu-news.org/assets/img/share/share-default-ar.jpg",
+   "excerpt": "وزارة التربية والتعليم أصدرت بياناً ينفي وجود قرار بتمديد إجازة منتصف العام الدراسي 2027 إلى شهر كامل، مؤكدة أن الإجازة ستستمر أسبوعين كما هو مقرر.",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -179,8 +180,8 @@
    "title": "تحديث افتتاح منشآت جديدة بجامعة الوادي الجديد الأهلية بتكلفة إجمالية 642 مليون جنيه",
    "url": "https://edu-news.org/ar/news/2026-12-27/%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%D9%85%D9%86%D8%B4%D8%A2%D8%AA-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%A8%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D9%88%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A%D8%A9-%D8%A8%D8%AA%D9%83%D9%84%D9%81%D8%A9-%D8%A5%D8%AC%D9%85%D8%A7%D9%84/",
    "date": null,
-   "image": null,
-   "excerpt": "",
+   "image": "https://edu-news.org/assets/img/share/share-default-ar.jpg",
+   "excerpt": "افتتح وزير التعليم العالي ومحافظ الوادي الجديد ورئيس الجامعة منشآت ومباني جديدة بجامعة الوادي الجديد الأهلية بتكلفة بلغت 642 مليون جنيه.",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
