@@ -1,13 +1,12 @@
 {
- "generatedAt": "2026-12-31T04:45:52.772Z",
+ "generatedAt": "2026-12-31T06:51:38.187Z",
  "sources": [
   {
    "id": "masrawy",
    "name": "مصراوي - التعليم",
    "url": "https://www.masrawy.com/news/education",
-   "status": "unreachable",
-   "count": 0,
-   "note": "HTTP 403"
+   "status": "ok",
+   "count": 12
   },
   {
    "id": "edu-news",
@@ -20,8 +19,8 @@
    "id": "taleem-alyoum",
    "name": "التعليم اليوم",
    "url": "https://taleemalyoum.com/",
-   "status": "empty",
-   "count": 0
+   "status": "ok",
+   "count": 3
   },
   {
    "id": "eltalim",
@@ -59,6 +58,114 @@
   }
  ],
  "items": [
+  {
+   "title": "نائب رئيس جامعة القاهرة يكشف لـ\"مصراوي\" خطة بالذكاء الاصطناعي لمواجهة",
+   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/31/3101780/-%D9%86%D8%A7%D8%A6%D8%A8-%D8%B1%D8%A6%D9%8A%D8%B3-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D9%8A%D9%83%D8%B4%D9%81-%D9%84%D9%80-%D9%85%D8%B5%D8%B1%D8%A7%D9%88%D9%8A-%D8%AE%D8%B7%D8%A9-%D8%A8%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%84%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9#education-latestNews",
+   "date": "2026-12-31T00:00:00.000Z",
+   "image": "https://media.gemini.media/img/large/2026/12/29/2026_12_29_19_5_36_722.webp",
+   "excerpt": "الدكتور محمود السعيد نائب رئيس جامعة القاهرة لشئون الدراسات العليا والبحوث يكشف في تصريحات خاصة لمصراوي تفاصيل تقرير استراتيجي يقترح توظيف الذكاء الاصطناعي للتنبؤ بنقص أدوية الأورا | مصراوي",
+   "source": "مصراوي - التعليم",
+   "sourceId": "masrawy"
+  },
+  {
+   "title": "نصائح من القومي للبحوث لتغذية التلاميذ قبل الذهاب للامتحان",
+   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/31/3101777/-%D9%86%D8%B5%D8%A7%D8%A6%D8%AD-%D9%85%D9%86-%D8%A7%D9%84%D9%82%D9%88%D9%85%D9%8A-%D9%84%D9%84%D8%A8%D8%AD%D9%88%D8%AB-%D9%84%D8%AA%D8%BA%D8%B0%D9%8A%D8%A9-%D8%A7%D9%84%D8%AA%D9%84%D8%A7%D9%85%D9%8A%D8%B0-%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D8%B0%D9%87%D8%A7%D8%A8-%D9%84%D9%84%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86#education-latestNews",
+   "date": "2026-12-31T00:00:00.000Z",
+   "image": "https://media.gemini.media/img/large/2026/2/27/2026_2_27_2_13_59_325.webp",
+   "excerpt": "الدكتورة رانيا أحمد بسيوني الباحثة بالمركز القومي للبحوث تقدم نصائح لتغذية المراهقين وأهمية وجبة الإفطار والخضروات والفواكه والبروتينات في دعم النمو وتقوية المناعة والوقاية من الأن | مصراوي",
+   "source": "مصراوي - التعليم",
+   "sourceId": "masrawy"
+  },
+  {
+   "title": "كيف يحاكي الذكاء الاصطناعي عقل الإنسان؟.. باحثة تكشف مفاجأة",
+   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/31/3101795/%D9%83%D9%8A%D9%81-%D9%8A%D8%AD%D8%A7%D9%83%D9%8A-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D8%B9%D9%82%D9%84-%D8%A7%D9%84%D8%A5%D9%86%D8%B3%D8%A7%D9%86-%D8%A8%D8%A7%D8%AD%D8%AB%D8%A9-%D8%AA%D9%83%D8%B4%D9%81-%D9%85%D9%81%D8%A7%D8%AC%D8%A3%D8%A9-#education-latestNews",
+   "date": "2026-12-31T00:00:00.000Z",
+   "image": "https://media.gemini.media/img/large/2026/12/17/2026_12_17_17_19_42_685.webp",
+   "excerpt": "مجلة المركز القومي للبحوث تستعرض في باب تبسيط العلوم تطبيقات الذكاء الاصطناعي والروبوتات المستوحاة من الكائنات الحية ودورها في تطوير الطب والبيئة والتعليم | مصراوي",
+   "source": "مصراوي - التعليم",
+   "sourceId": "masrawy"
+  },
+  {
+   "title": "اختيار أستاذ بطب قصر العيني عضوا بمجلس إدارة هيئة الرعاية الصحية",
+   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/31/3101785/%D8%A7%D8%AE%D8%AA%D9%8A%D8%A7%D8%B1-%D8%A3%D8%B3%D8%AA%D8%A7%D8%B0-%D8%A8%D8%B7%D8%A8-%D9%82%D8%B5%D8%B1-%D8%A7%D9%84%D8%B9%D9%8A%D9%86%D9%8A-%D8%B9%D8%B6%D9%88%D8%A7-%D8%A8%D9%85%D8%AC%D9%84%D8%B3-%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D9%87%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D8%B1%D8%B9%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%A9#education-latestNews",
+   "date": "2026-12-31T00:00:00.000Z",
+   "image": "https://media.gemini.media/img/large/2026/12/30/2026_12_30_23_23_19_875.webp",
+   "excerpt": "عميد كلية طب قصر العيني يهنئ أستاذ جراحة التجميل باختياره ممثل ا للمجتمع المدني من الخبراء في إدارة الرعاية الصحية بمجلس إدارة الهيئة لمدة 4 سنوات | مصراوي",
+   "source": "مصراوي - التعليم",
+   "sourceId": "masrawy"
+  },
+  {
+   "title": "جامعة العاصمة: 1526 مشاركة طلابية و50 نشاطًا للوافدين خلال 2026",
+   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/30/3101798/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D8%B5%D9%85%D8%A9-1526-%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-%D8%B7%D9%84%D8%A7%D8%A8%D9%8A%D8%A9-%D9%8850-%D9%86%D8%B4%D8%A7%D8%B7-%D8%A7-%D9%84%D9%84%D9%88%D8%A7%D9%81%D8%AF%D9%8A%D9%86-%D8%AE%D9%84%D8%A7%D9%84-2026#education-latestNews",
+   "date": "2026-12-30T00:00:00.000Z",
+   "image": "https://media.gemini.media/img/large/2026/12/11/2026_12_11_15_58_19_906.webp",
+   "excerpt": "مكتب الطلاب الوافدين بجامعة العاصمة يستعرض حصاد أنشطته خلال 2026 بمشاركة طلابية من 46 جنسية وتنظيم 50 نشاط ا رياضي ا وثقافي ا واجتماعي ا إلى جانب المشاركة في معارض تعليمية دولية بس | مصراوي",
+   "source": "مصراوي - التعليم",
+   "sourceId": "masrawy"
+  },
+  {
+   "title": "حصاد الجامعة الأمريكية في 2026| أبحاث عالمية ولقب إفريقيا في الألعاب الجامعية",
+   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/30/3101776/%D8%AD%D8%B5%D8%A7%D8%AF-%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9-%D9%81%D9%8A-2026-%D8%A3%D8%A8%D8%AD%D8%A7%D8%AB-%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9-%D9%88%D9%84%D9%82%D8%A8-%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D9%84%D8%B9%D8%A7%D8%A8-%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D9%8A%D8%A9#education-latestNews",
+   "date": "2026-12-30T00:00:00.000Z",
+   "image": "https://media.gemini.media/img/large/2026/8/29/2026_8_29_0_23_42_28.webp",
+   "excerpt": "الجامعة الأمريكية بالقاهرة تستعرض حصاد عام 2026 في البحث العلمي والابتكار والتعليم والرياضة والاستدامة من بينها المشاركة في مشروع الجينوم المصري وتدريب متخصصين أفارقة وتتويج طلابها | مصراوي",
+   "source": "مصراوي - التعليم",
+   "sourceId": "masrawy"
+  },
+  {
+   "title": "أكاديمية البحث العلمي توضح حقيقة أعداد المقبولين ببرنامج جامعة الطفل",
+   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/30/3101752/%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A-%D8%AA%D9%88%D8%B6%D8%AD-%D8%AD%D9%82%D9%8A%D9%82%D8%A9-%D8%A3%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%88%D9%84%D9%8A%D9%86-%D8%A8%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%B7%D9%81%D9%84#education-latestNews",
+   "date": "2026-12-30T00:00:00.000Z",
+   "image": "https://media.gemini.media/img/large/2026/12/30/2026_12_30_22_25_27_147.webp",
+   "excerpt": "إدارة برنامج جامعة الطفل تؤكد أن الأعداد المحددة لكل جامعة تمثل إجمالي طاقتها الاستيعابية لاستقبال الطلاب عبر المراحل التعليمية الست وليس عدد المقبولين في مرحلة واحدة | مصراوي",
+   "source": "مصراوي - التعليم",
+   "sourceId": "masrawy"
+  },
+  {
+   "title": "التعليم العالي: مستشفيات جامعة أسيوط تقدم 6.9 مليون خدمة طبية خلال 2026",
+   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/30/3101750/%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%8A-%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%8A%D8%A7%D8%AA-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A3%D8%B3%D9%8A%D9%88%D8%B7-%D8%AA%D9%82%D8%AF%D9%85-6-9-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AE%D8%AF%D9%85%D8%A9-%D8%B7%D8%A8%D9%8A%D8%A9-%D8%AE%D9%84%D8%A7%D9%84-2026#education-latestNews",
+   "date": "2026-12-30T00:00:00.000Z",
+   "image": "https://media.gemini.media/img/large/2026/12/7/2026_12_7_19_34_13_617.webp",
+   "excerpt": "مستشفيات جامعة أسيوط تستعرض حصاد خدماتها خلال 2026 بإجمالي 6 ملايين و887 ألف خدمة طبية وتشخيصية واستقبال مرضى من مختلف المحافظات والدول | مصراوي",
+   "source": "مصراوي - التعليم",
+   "sourceId": "masrawy"
+  },
+  {
+   "title": "جامعة القاهرة تعزز شراكاتها البحثية مع 180 مجموعة شركات مصرية ودولية",
+   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/30/3101424/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D8%AA%D8%B9%D8%B2%D8%B2-%D8%B4%D8%B1%D8%A7%D9%83%D8%A7%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB%D9%8A%D8%A9-%D9%85%D8%B9-180-%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9-%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D9%88%D8%AF%D9%88%D9%84%D9%8A%D8%A9#education-latestNews",
+   "date": "2026-12-30T00:00:00.000Z",
+   "image": "https://media.gemini.media/img/large/2026/12/30/2026_12_30_12_33_15_42.webp",
+   "excerpt": "تقرير بريطاني يرصد تعاون جامعة القاهرة مع 180 مجموعة شركات خلال الفترة من 2021 إلى 2025 من خلال 343 عمل ا بحثي ا مشترك ا في قطاعات صناعية وتكنولوجية متنوعة | مصراوي",
+   "source": "مصراوي - التعليم",
+   "sourceId": "masrawy"
+  },
+  {
+   "title": "نائب رئيس جامعة القاهرة يكشف 3 سيناريوهات لمستقبل مصر المناخي",
+   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/30/3101290/%D9%86%D8%A7%D8%A6%D8%A8-%D8%B1%D8%A6%D9%8A%D8%B3-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D9%8A%D9%83%D8%B4%D9%81-3-%D8%B3%D9%8A%D9%86%D8%A7%D8%B1%D9%8A%D9%88%D9%87%D8%A7%D8%AA-%D9%84%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%AE%D9%8A#education-latestNews",
+   "date": "2026-12-30T00:00:00.000Z",
+   "image": "https://media.gemini.media/img/large/2026/12/29/2026_12_29_19_5_36_722.webp",
+   "excerpt": "الدكتور محمود السعيد نائب رئيس جامعة القاهرة لشئون الدراسات العليا والبحوث يكشف في تصريحات خاصة لمصراوي تفاصيل تقرير علمي يستعرض تقنيات هندسية لمواجهة التلوث المائي والجزر الحرارية | مصراوي",
+   "source": "مصراوي - التعليم",
+   "sourceId": "masrawy"
+  },
+  {
+   "title": "فتح التسجيل بجامعة الطفل 2027.. شروط القبول",
+   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/30/3101293/%D9%81%D8%AA%D8%AD-%D8%A7%D9%84%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-%D8%A8%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%B7%D9%81%D9%84-2027-%D8%B4%D8%B1%D9%88%D8%B7-%D8%A7%D9%84%D9%82%D8%A8%D9%88%D9%84#education-latestNews",
+   "date": "2026-12-30T00:00:00.000Z",
+   "image": "https://media.gemini.media/img/large/2025/12/4/2025_12_4_23_46_24_349.webp",
+   "excerpt": "أعلنت أكاديمية البحث العلمي والتكنولوجيا فتح باب التسجيل للدفعة الحادية عشرة من جامعة الطفل اعتبار ا من 29 ديسمبر 2026 ولمدة 3 أيام وفق جدول زمني محدد لكل جامعة مع إتاحة التقديم لل | مصراوي",
+   "source": "مصراوي - التعليم",
+   "sourceId": "masrawy"
+  },
+  {
+   "title": "معهد بحوث البترول ينشر 490 بحثًا دوليًا خلال 2026.. و25 عالمًا بقائمة ستانفورد",
+   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/30/3101294/%D9%85%D8%B9%D9%87%D8%AF-%D8%A8%D8%AD%D9%88%D8%AB-%D8%A7%D9%84%D8%A8%D8%AA%D8%B1%D9%88%D9%84-%D9%8A%D9%86%D8%B4%D8%B1-490-%D8%A8%D8%AD%D8%AB-%D8%A7-%D8%AF%D9%88%D9%84%D9%8A-%D8%A7-%D8%AE%D9%84%D8%A7%D9%84-2026-%D9%8825-%D8%B9%D8%A7%D9%84%D9%85-%D8%A7-%D8%A8%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%B3%D8%AA%D8%A7%D9%86%D9%81%D9%88%D8%B1%D8%AF#education-latestNews",
+   "date": "2026-12-30T00:00:00.000Z",
+   "image": "https://media.gemini.media/img/large/2015/9/29/2015_9_29_12_45_57_545.webp",
+   "excerpt": "كشف معهد بحوث البترول المصري حصاد إنجازاته خلال عام 2026 والتي تضمنت نشر 490 بحث ا دولي ا وإدراج 25 عالم ا بقائمة ستانفورد لأعلى 2 من علماء العالم إلى جانب تنفيذ 45 مشروع ا بحثي ا | مصراوي",
+   "source": "مصراوي - التعليم",
+   "sourceId": "masrawy"
+  },
   {
    "title": "تحديث جامعة بنها تشارك في المؤتمر الدولي الصيني المصري حول الزراعة الخضراء والبيئة",
    "url": "https://edu-news.org/ar/news/2026-12-30/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A8%D9%86%D9%87%D8%A7-%D8%AA%D8%B4%D8%A7%D8%B1%D9%83-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%A4%D8%AA%D9%85%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-%D8%A7%D9%84%D8%B5%D9%8A%D9%86%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D8%AD%D9%88%D9%84-%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D8%A9/",
@@ -108,8 +215,8 @@
    "title": "تحديث جامعة القاهرة تعتمد قائمة ترشيح اثنتين وعشرين شخصية لجوائز الدولة",
    "url": "https://edu-news.org/ar/news/2026-12-30/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D8%AA%D8%B9%D8%AA%D9%85%D8%AF-%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%AA%D8%B1%D8%B4%D9%8A%D8%AD-%D8%A7%D8%AB%D9%86%D8%AA%D9%8A%D9%86-%D9%88%D8%B9%D8%B4%D8%B1%D9%8A%D9%86-%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9-%D9%84%D8%AC%D9%88%D8%A7%D8%A6%D8%B2-%D8%A7/",
    "date": null,
-   "image": null,
-   "excerpt": "",
+   "image": "https://edu-news.org/assets/img/share/share-default-ar.jpg",
+   "excerpt": "اعتمد مجلس جامعة القاهرة ترشيح 22 شخصية أكاديمية وفنية وقانونية لنيل جوائز الدولة لعامي 2026 و2027، وشملت القائمة المخرجة إنعام محمد علي والمستشار عبد المجيد محمود.",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -189,8 +296,8 @@
    "title": "تحديث ضمان جودة التعليم تبحث مع مؤسسة التدريب الأوروبية ربط المؤهلات المصرية بالمنصات الدولية",
    "url": "https://edu-news.org/ar/news/2026-12-29/%D8%B6%D9%85%D8%A7%D9%86-%D8%AC%D9%88%D8%AF%D8%A9-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%AA%D8%A8%D8%AD%D8%AB-%D9%85%D8%B9-%D9%85%D8%A4%D8%B3%D8%B3%D8%A9-%D8%A7%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A%D8%A9-%D8%B1%D8%A8%D8%B7-%D8%A7%D9%84%D9%85%D8%A4%D9%87%D9%84/",
    "date": null,
-   "image": "https://edu-news.org/assets/img/share/share-default-ar.jpg",
-   "excerpt": "نظمت الهيئة القومية لضمان جودة التعليم والاعتماد اجتماعًا مع مؤسسة التدريب الأوروبية لبحث إتاحة المؤهلات المصرية رقميًا وتعزيز الاعتراف بها دوليًا.",
+   "image": null,
+   "excerpt": "",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -198,8 +305,8 @@
    "title": "تحديث إجازة نصف العام الجامعي تبدأ 23 يناير 2027 وتنتهي 4 فبراير",
    "url": "https://edu-news.org/ar/news/2026-12-29/%D8%A5%D8%AC%D8%A7%D8%B2%D8%A9-%D9%86%D8%B5%D9%81-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D9%8A-%D8%AA%D8%A8%D8%AF%D8%A3-23-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1-2027-%D9%88%D8%AA%D9%86%D8%AA%D9%87%D9%8A-4-%D9%81%D8%A8%D8%B1%D8%A7%D9%8A%D8%B1/",
    "date": null,
-   "image": "https://edu-news.org/assets/img/share/share-default-ar.jpg",
-   "excerpt": "حددت الخريطة الزمنية للعام الجامعي 2026/2027 موعد إجازة منتصف العام، على أن تبدأ الدراسة بالفصل الثاني في 6 فبراير.",
+   "image": null,
+   "excerpt": "",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -207,8 +314,8 @@
    "title": "تحديث محافظ دمياط يتفقد المدرسة المصرية اليابانية بكفر البطيخ لمتابعة سير العملية التعليمية",
    "url": "https://edu-news.org/ar/news/2026-12-28/%D9%85%D8%AD%D8%A7%D9%81%D8%B8-%D8%AF%D9%85%D9%8A%D8%A7%D8%B7-%D9%8A%D8%AA%D9%81%D9%82%D8%AF-%D8%A7%D9%84%D9%85%D8%AF%D8%B1%D8%B3%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%8A%D8%A7%D8%A8%D8%A7%D9%86%D9%8A%D8%A9-%D8%A8%D9%83%D9%81%D8%B1-%D8%A7%D9%84%D8%A8%D8%B7%D9%8A%D8%AE-%D9%84%D9%85%D8%AA%D8%A7/",
    "date": null,
-   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/eb1590cb42c6bc44c5dbcf85e38cd1d34763a5a8-1599x1066.jpg?w=1200&amp;h=628&amp;fit=crop&amp;q=90&amp;fm=jpg",
-   "excerpt": "أجرى محافظ دمياط جولة تفقدية بالمدرسة المصرية اليابانية بكفر البطيخ، للاطلاع على انتظام الدراسة والأنشطة التربوية المطبقة، بما في ذلك أنشطة التوكاتسو.",
+   "image": null,
+   "excerpt": "",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -216,8 +323,8 @@
    "title": "تحديث التعليم العالي تعلن حصاد 2026 وتفتح باب التقديم لبرنامج علماء المستقبل",
    "url": "https://edu-news.org/ar/news/2026-12-28/%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%8A-%D8%AA%D8%B9%D9%84%D9%86-%D8%AD%D8%B5%D8%A7%D8%AF-2026-%D9%88%D8%AA%D9%81%D8%AA%D8%AD-%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%AA%D9%82%D8%AF%D9%8A%D9%85-%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%B9%D9%84%D9%85%D8%A7/",
    "date": null,
-   "image": "https://edu-news.org/assets/img/share/share-default-ar.jpg",
-   "excerpt": "أعلنت وزارة التعليم العالي عن إيفاد 571 باحثاً خلال عام 2026، مع فتح باب التقدم لبرنامج علماء المستقبل حتى منتصف فبراير المقبل.",
+   "image": null,
+   "excerpt": "",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -225,8 +332,8 @@
    "title": "تحديث طلاب الصفوف الثالث والرابع والخامس الابتدائي بالأزهر يؤدون امتحان اللغة العربية اليوم",
    "url": "https://edu-news.org/ar/news/2026-12-28/%D8%B7%D9%84%D8%A7%D8%A8-%D8%A7%D9%84%D8%B5%D9%81%D9%88%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D9%88%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D9%88%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D8%A8%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1-%D9%8A%D8%A4%D8%AF%D9%88%D9%86-%D8%A7/",
    "date": null,
-   "image": "https://edu-news.org/assets/img/share/share-default-ar.jpg",
-   "excerpt": "يخوض تلاميذ الصفوف الثالث والرابع والخامس الابتدائي بالمعاهد الأزهرية اليوم الإثنين امتحانات الفصل الدراسي الأول في مادة اللغة العربية والخط والإملاء.",
+   "image": null,
+   "excerpt": "",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -234,8 +341,8 @@
    "title": "تحديث وزارة التربية تؤكد عدم تمديد إجازة منتصف العام 2027",
    "url": "https://edu-news.org/ar/news/2026-12-27/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%AA%D8%A4%D9%83%D8%AF-%D8%B9%D8%AF%D9%85-%D8%AA%D9%85%D8%AF%D9%8A%D8%AF-%D8%A5%D8%AC%D8%A7%D8%B2%D8%A9-%D9%85%D9%86%D8%AA%D8%B5%D9%81-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-2027/",
    "date": null,
-   "image": "https://edu-news.org/assets/img/share/share-default-ar.jpg",
-   "excerpt": "وزارة التربية والتعليم أصدرت بياناً ينفي وجود قرار بتمديد إجازة منتصف العام الدراسي 2027 إلى شهر كامل، مؤكدة أن الإجازة ستستمر أسبوعين كما هو مقرر.",
+   "image": null,
+   "excerpt": "",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -243,8 +350,8 @@
    "title": "تحديث الهيئة المصرية لضمان الجودة تعتمد مدرسة مياه الشرب والصرف الصحي بقويسنا",
    "url": "https://edu-news.org/ar/news/2026-12-26/%D8%A7%D9%84%D9%87%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D9%84%D8%B6%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D8%AC%D9%88%D8%AF%D8%A9-%D8%AA%D8%B9%D8%AA%D9%85%D8%AF-%D9%85%D8%AF%D8%B1%D8%B3%D8%A9-%D9%85%D9%8A%D8%A7%D9%87-%D8%A7%D9%84%D8%B4%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B5%D8%B1%D9%81-%D8%A7%D9%84/",
    "date": null,
-   "image": "https://edu-news.org/assets/img/share/share-default-ar.jpg",
-   "excerpt": "حصلت المدرسة الثانوية الفنية لمياه الشرب والصرف الصحي بقويسنا على اعتماد الهيئة المصرية لضمان الجودة والاعتماد في التعليم التقني والفني والتدريب المهني «إتقان» لتطوير منظومة التعليم الفني.",
+   "image": null,
+   "excerpt": "",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -252,8 +359,8 @@
    "title": "تحديث «تجارة عين شمس» تختتم مؤتمرها الدولي بوثيقة لربط التعليم بسوق العمل",
    "url": "https://edu-news.org/ar/news/2026-12-26/%C2%AB%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D8%B9%D9%8A%D9%86-%D8%B4%D9%85%D8%B3%C2%BB-%D8%AA%D8%AE%D8%AA%D8%AA%D9%85-%D9%85%D8%A4%D8%AA%D9%85%D8%B1%D9%87%D8%A7-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-%D8%A8%D9%88%D8%AB%D9%8A%D9%82%D8%A9-%D9%84%D8%B1%D8%A8%D8%B7-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%A8%D8%B3%D9%88/",
    "date": null,
-   "image": "https://edu-news.org/assets/img/share/share-default-ar.jpg",
-   "excerpt": "اختتمت كلية التجارة بجامعة عين شمس مؤتمرها الدولي الثاني، معلنة عن وثيقة إستراتيجية تهدف إلى تعزيز الشراكة مع قطاع الأعمال وتأهيل الخريجين لمتطلبات سوق العمل.",
+   "image": null,
+   "excerpt": "",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -261,8 +368,8 @@
    "title": "تحديث تفاصيل مواعيد امتحانات منتصف العام لصفوف النقل والشهادة الإعدادية",
    "url": "https://edu-news.org/ar/news/2026-12-26/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D9%85%D9%86%D8%AA%D8%B5%D9%81-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D9%84%D8%B5%D9%81%D9%88%D9%81-%D8%A7%D9%84%D9%86%D9%82%D9%84-%D9%88%D8%A7%D9%84%D8%B4%D9%87%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%A5%D8%B9/",
    "date": null,
-   "image": "https://edu-news.org/assets/img/share/share-default-ar.jpg",
-   "excerpt": "أعلنت وزارة التربية والتعليم والمديريات التعليمية تفاصيل مواعيد امتحانات الفصل الدراسي الأول لصفوف النقل والشهادة الإعدادية للعام الدراسي 2026 / 2027.",
+   "image": null,
+   "excerpt": "",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -270,8 +377,8 @@
    "title": "تحديث الإسكندرية تنفذ 18 مدرسة جديدة وتستلم 20 أخرى لتقليل الكثافة الطلابية",
    "url": "https://edu-news.org/ar/news/2026-12-26/%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9-%D8%AA%D9%86%D9%81%D8%B0-18-%D9%85%D8%AF%D8%B1%D8%B3%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%88%D8%AA%D8%B3%D8%AA%D9%84%D9%85-20-%D8%A3%D8%AE%D8%B1%D9%89-%D9%84%D8%AA%D9%82%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D9%83%D8%AB%D8%A7%D9%81%D8%A9/",
    "date": null,
-   "image": "https://edu-news.org/assets/img/share/share-default-ar.jpg",
-   "excerpt": "يشهد قطاع التعليم بالإسكندرية طفرة إنشائية تشمل تنفيذ 18 مدرسة جديدة واستلام 20 أخرى، إلى جانب صيانة مؤسسات تعليمية وتوزيع تخت مدرسية.",
+   "image": null,
+   "excerpt": "",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -279,10 +386,28 @@
    "title": "تحديث أكاديمية OpenAI تتيح دورات مجانية لتعلم مهارات الذكاء الاصطناعي للطلاب",
    "url": "https://edu-news.org/ar/news/2026-12-25/%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A%D8%A9-openai-%D8%AA%D8%AA%D9%8A%D8%AD-%D8%AF%D9%88%D8%B1%D8%A7%D8%AA-%D9%85%D8%AC%D8%A7%D9%86%D9%8A%D8%A9-%D9%84%D8%AA%D8%B9%D9%84%D9%85-%D9%85%D9%87%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86/",
    "date": null,
-   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/77a8c23eb503a33d8068bfd7a12fc709da07771c-1600x900.jpg?w=1200&amp;h=628&amp;fit=crop&amp;q=90&amp;fm=jpg",
-   "excerpt": "فتحت أكاديمية OpenAI أبوابها أمام الطلاب لتعلم أساسيات الذكاء الاصطناعي وتطبيقاته عبر مسارات تدريبية مجانية، مع منح شهادات إتمام للمجتازين.",
+   "image": null,
+   "excerpt": "",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
+  },
+  {
+   "title": "حصاد 2026.. جامعة بورسعيد ترسخ حضورها على خريطة التصنيفات الدولية وتحصد مراكز متقدمة في أبرز التصنيفات العالمية والعربية",
+   "url": "https://taleemalyoum.com/%d8%ad%d8%b5%d8%a7%d8%af-2026-%d8%ac%d8%a7%d9%85%d8%b9%d8%a9-%d8%a8%d9%88%d8%b1%d8%b3%d8%b9%d9%8a%d8%af-%d8%aa%d8%b1%d8%b3%d8%ae-%d8%ad%d8%b6%d9%88%d8%b1%d9%87%d8%a7-%d8%b9%d9%84%d9%89-%d8%ae%d8%b1/",
+   "date": null,
+   "image": null,
+   "excerpt": "",
+   "source": "التعليم اليوم",
+   "sourceId": "taleem-alyoum"
+  },
+  {
+   "title": "مستشفى «500500» بجامعة القاهرة يحصد التقييم الذهبي للمستشفيات الخضراء واعتماد الهرم الأخضر",
+   "url": "https://taleemalyoum.com/%d9%85%d8%b3%d8%aa%d8%b4%d9%81%d9%89-500500-%d8%a8%d8%ac%d8%a7%d9%85%d8%b9%d8%a9-%d8%a7%d9%84%d9%82%d8%a7%d9%87%d8%b1%d8%a9-%d9%8a%d8%ad%d8%b5%d8%af-%d8%a7%d9%84%d8%aa%d9%82%d9%8a%d9%8a/",
+   "date": null,
+   "image": null,
+   "excerpt": "",
+   "source": "التعليم اليوم",
+   "sourceId": "taleem-alyoum"
   }
  ]
 }
