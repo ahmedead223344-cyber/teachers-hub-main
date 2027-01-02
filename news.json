@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T10:25:44.688Z",
+ "generatedAt": "2027-01-02T12:31:23.875Z",
  "sources": [
   {
    "id": "masrawy",
@@ -19,9 +19,8 @@
    "id": "taleem-alyoum",
    "name": "التعليم اليوم",
    "url": "https://taleemalyoum.com/",
-   "status": "unreachable",
-   "count": 0,
-   "note": "HTTP 0"
+   "status": "ok",
+   "count": 2
   },
   {
    "id": "eltalim",
@@ -59,6 +58,33 @@
   }
  ],
  "items": [
+  {
+   "title": "المستشفيات الجامعية تنجز 109 آلاف حالة ضمن قوائم الانتظار خلال 2026.. بزيادة",
+   "url": "https://www.masrawy.com/news/education-universityeducation/details/2027/1/2/3102796/%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D9%8A%D8%A9-%D8%AA%D9%86%D8%AC%D8%B2-109-%D8%A2%D9%84%D8%A7%D9%81-%D8%AD%D8%A7%D9%84%D8%A9-%D8%B6%D9%85%D9%86-%D9%82%D9%88%D8%A7%D8%A6%D9%85-%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D8%B8%D8%A7%D8%B1-%D8%AE%D9%84%D8%A7%D9%84-2026-%D8%A8%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9#education-latestNews",
+   "date": "2027-01-02T00:00:00.000Z",
+   "image": "https://media.gemini.media/img/large/2025/6/27/2025_6_27_16_37_32_759.webp",
+   "excerpt": "أعلنت وزارة التعليم العالي والبحث العلمي نجاح المستشفيات الجامعية في إنجاز 109 آلاف و485 حالة ضمن مبادرة قوائم الانتظار خلال عام 2026 التفاصيل من هنا | مصراوي",
+   "source": "مصراوي - التعليم",
+   "sourceId": "masrawy"
+  },
+  {
+   "title": "\"القومي للبحوث\": 5 مشروبات دافئة تساعد على ترطيب الجسم خلال الشتاء",
+   "url": "https://www.masrawy.com/news/education-universityeducation/details/2027/1/2/3102781/-%D8%A7%D9%84%D9%82%D9%88%D9%85%D9%8A-%D9%84%D9%84%D8%A8%D8%AD%D9%88%D8%AB-5-%D9%85%D8%B4%D8%B1%D9%88%D8%A8%D8%A7%D8%AA-%D8%AF%D8%A7%D9%81%D8%A6%D8%A9-%D8%AA%D8%B3%D8%A7%D8%B9%D8%AF-%D8%B9%D9%84%D9%89-%D8%AA%D8%B1%D8%B7%D9%8A%D8%A8-%D8%A7%D9%84%D8%AC%D8%B3%D9%85-%D8%AE%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%B4%D8%AA%D8%A7%D8%A1#education-latestNews",
+   "date": "2027-01-02T00:00:00.000Z",
+   "image": "https://media.gemini.media/img/large/2026/3/17/2026_3_17_0_4_22_523.webp",
+   "excerpt": "كشفت أستاذة للتغذية التطبيقية في المركز القومي للبحوث عن أفضل المشروبات الدافئة التي تساعد في ترطيب الجسم خلال الطقس البارد التفاصيل من هنا | مصراوي",
+   "source": "مصراوي - التعليم",
+   "sourceId": "masrawy"
+  },
+  {
+   "title": "رئيس جامعة عين شمس يصدر 6 قرارات جديدة بتكليفات وتعيينات في أقسام طب الأسنان",
+   "url": "https://www.masrawy.com/news/education-universityeducation/details/2027/1/2/3102768/%D8%B1%D8%A6%D9%8A%D8%B3-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%B9%D9%8A%D9%86-%D8%B4%D9%85%D8%B3-%D9%8A%D8%B5%D8%AF%D8%B1-6-%D9%82%D8%B1%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%A8%D8%AA%D9%83%D9%84%D9%8A%D9%81%D8%A7%D8%AA-%D9%88%D8%AA%D8%B9%D9%8A%D9%8A%D9%86%D8%A7%D8%AA-%D9%81%D9%8A-%D8%A3%D9%82%D8%B3%D8%A7%D9%85-%D8%B7%D8%A8-%D8%A7%D9%84%D8%A3%D8%B3%D9%86%D8%A7%D9%86#education-latestNews",
+   "date": "2027-01-02T00:00:00.000Z",
+   "image": "https://media.gemini.media/img/large/2026/9/27/2026_9_27_0_18_6_608.webp",
+   "excerpt": "تغييرات جديدة بأقسام طب الأسنان في عين شمس القرارات شملت تعيين رئيسين لمجلسي قسمي علاج الجذور وبيولوجيا الفم وتكليف 4 أعضاء بأعمال رئاسة أقسام أخرى لمدة عام للتفاصيل | مصراوي",
+   "source": "مصراوي - التعليم",
+   "sourceId": "masrawy"
+  },
   {
    "title": "25 أستاذًا يتنافسون على رئاسة جامعة بني سويف الأهلية.. تعرف على الأسماء",
    "url": "https://www.masrawy.com/news/education-universityeducation/details/2027/1/1/3102471/25-%D8%A3%D8%B3%D8%AA%D8%A7%D8%B0-%D8%A7-%D9%8A%D8%AA%D9%86%D8%A7%D9%81%D8%B3%D9%88%D9%86-%D8%B9%D9%84%D9%89-%D8%B1%D8%A6%D8%A7%D8%B3%D8%A9-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A8%D9%86%D9%8A-%D8%B3%D9%88%D9%8A%D9%81-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A%D8%A9-%D8%AA%D8%B9%D8%B1%D9%81-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%A3%D8%B3%D9%85%D8%A7%D8%A1#education-latestNews",
@@ -141,31 +167,13 @@
    "sourceId": "masrawy"
   },
   {
-   "title": "كيف يحاكي الذكاء الاصطناعي عقل الإنسان؟.. باحثة تكشف مفاجأة",
-   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/31/3101795/%D9%83%D9%8A%D9%81-%D9%8A%D8%AD%D8%A7%D9%83%D9%8A-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D8%B9%D9%82%D9%84-%D8%A7%D9%84%D8%A5%D9%86%D8%B3%D8%A7%D9%86-%D8%A8%D8%A7%D8%AD%D8%AB%D8%A9-%D8%AA%D9%83%D8%B4%D9%81-%D9%85%D9%81%D8%A7%D8%AC%D8%A3%D8%A9-#education-latestNews",
-   "date": "2026-12-31T00:00:00.000Z",
-   "image": "https://media.gemini.media/img/large/2026/12/17/2026_12_17_17_19_42_685.webp",
-   "excerpt": "مجلة المركز القومي للبحوث تستعرض في باب تبسيط العلوم تطبيقات الذكاء الاصطناعي والروبوتات المستوحاة من الكائنات الحية ودورها في تطوير الطب والبيئة والتعليم | مصراوي",
-   "source": "مصراوي - التعليم",
-   "sourceId": "masrawy"
-  },
-  {
-   "title": "اختيار أستاذ بطب قصر العيني عضوا بمجلس إدارة هيئة الرعاية الصحية",
-   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/31/3101785/%D8%A7%D8%AE%D8%AA%D9%8A%D8%A7%D8%B1-%D8%A3%D8%B3%D8%AA%D8%A7%D8%B0-%D8%A8%D8%B7%D8%A8-%D9%82%D8%B5%D8%B1-%D8%A7%D9%84%D8%B9%D9%8A%D9%86%D9%8A-%D8%B9%D8%B6%D9%88%D8%A7-%D8%A8%D9%85%D8%AC%D9%84%D8%B3-%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D9%87%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D8%B1%D8%B9%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%A9#education-latestNews",
-   "date": "2026-12-31T00:00:00.000Z",
-   "image": "https://media.gemini.media/img/large/2026/12/30/2026_12_30_23_23_19_875.webp",
-   "excerpt": "عميد كلية طب قصر العيني يهنئ أستاذ جراحة التجميل باختياره ممثل ا للمجتمع المدني من الخبراء في إدارة الرعاية الصحية بمجلس إدارة الهيئة لمدة 4 سنوات | مصراوي",
-   "source": "مصراوي - التعليم",
-   "sourceId": "masrawy"
-  },
-  {
-   "title": "جامعة العاصمة: 1526 مشاركة طلابية و50 نشاطًا للوافدين خلال 2026",
-   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/30/3101798/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D8%B5%D9%85%D8%A9-1526-%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-%D8%B7%D9%84%D8%A7%D8%A8%D9%8A%D8%A9-%D9%8850-%D9%86%D8%B4%D8%A7%D8%B7-%D8%A7-%D9%84%D9%84%D9%88%D8%A7%D9%81%D8%AF%D9%8A%D9%86-%D8%AE%D9%84%D8%A7%D9%84-2026#education-latestNews",
-   "date": "2026-12-30T00:00:00.000Z",
-   "image": "https://media.gemini.media/img/large/2026/12/11/2026_12_11_15_58_19_906.webp",
-   "excerpt": "مكتب الطلاب الوافدين بجامعة العاصمة يستعرض حصاد أنشطته خلال 2026 بمشاركة طلابية من 46 جنسية وتنظيم 50 نشاط ا رياضي ا وثقافي ا واجتماعي ا إلى جانب المشاركة في معارض تعليمية دولية بس | مصراوي",
-   "source": "مصراوي - التعليم",
-   "sourceId": "masrawy"
+   "title": "تحديث بدء تسجيل الاستمارة الإلكترونية لطلاب الصف الثاني الثانوي بنظام البكالوريا",
+   "url": "https://edu-news.org/ar/news/2027-01-02/%D8%A8%D8%AF%D8%A1-%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%85%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D8%A7%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%88%D9%8A-%D8%A8%D9%86/",
+   "date": null,
+   "image": "https://edu-news.org/assets/img/share/share-default-ar.jpg",
+   "excerpt": "أعلنت وزارة التربية والتعليم بدء تسجيل الاستمارة الإلكترونية لطلاب الصف الثاني الثانوي بنظام البكالوريا المصرية لاختبارات العام الدراسي 2026/2027 حتى نهاية يناير الجاري.",
+   "source": "أخبار التعليم",
+   "sourceId": "edu-news"
   },
   {
    "title": "تحديث كلية الطب بجامعة المنيا تنظم ملتقى الحضارات وتبادل الثقافات للطلاب الوافدين",
@@ -288,8 +296,8 @@
    "title": "تحديث النيابة الإدارية تخصص خط ساخن لتلقي شكاوى التحرش والاعتداء على الطلاب",
    "url": "https://edu-news.org/ar/news/2026-12-31/%D8%A7%D9%84%D9%86%D9%8A%D8%A7%D8%A8%D8%A9-%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D9%8A%D8%A9-%D8%AA%D8%AE%D8%B5%D8%B5-%D8%AE%D8%B7-%D8%B3%D8%A7%D8%AE%D9%86-%D9%84%D8%AA%D9%84%D9%82%D9%8A-%D8%B4%D9%83%D8%A7%D9%88%D9%89-%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D8%B4-%D9%88%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1-%D8%B9/",
    "date": null,
-   "image": "https://edu-news.org/assets/img/share/share-default-ar.jpg",
-   "excerpt": "دعت هيئة النيابة الإدارية إلى الإبلاغ الفوري عن وقائع التحرش والاعتداء على الطلاب عبر الخط الساخن 16117، مؤكدة أن حماية الطلاب مسؤولية مشتركة.",
+   "image": null,
+   "excerpt": "",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -384,13 +392,22 @@
    "sourceId": "edu-news"
   },
   {
-   "title": "تحديث وزارة الداخلية وتعليم الكبار توقعان بروتوكولاً لاستحداث مجال لمحو الأمية الرقمية",
-   "url": "https://edu-news.org/ar/news/2026-12-29/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%D8%A9-%D9%88%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D9%83%D8%A8%D8%A7%D8%B1-%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D9%86-%D8%A8%D8%B1%D9%88%D8%AA%D9%88%D9%83%D9%88%D9%84%D8%A7-%D9%84%D8%A7%D8%B3%D8%AA%D8%AD%D8%AF%D8%A7%D8%AB-%D9%85%D8%AC%D8%A7%D9%84/",
+   "title": "مستشفى «500500» بجامعة القاهرة يحصد التقييم الذهبي للمستشفيات الخضراء واعتماد الهرم الأخضر",
+   "url": "https://taleemalyoum.com/%d9%85%d8%b3%d8%aa%d8%b4%d9%81%d9%89-500500-%d8%a8%d8%ac%d8%a7%d9%85%d8%b9%d8%a9-%d8%a7%d9%84%d9%82%d8%a7%d9%87%d8%b1%d8%a9-%d9%8a%d8%ad%d8%b5%d8%af-%d8%a7%d9%84%d8%aa%d9%82%d9%8a%d9%8a/",
    "date": null,
    "image": null,
    "excerpt": "",
-   "source": "أخبار التعليم",
-   "sourceId": "edu-news"
+   "source": "التعليم اليوم",
+   "sourceId": "taleem-alyoum"
+  },
+  {
+   "title": "حصاد 2026.. جامعة بورسعيد ترسخ حضورها على خريطة التصنيفات الدولية وتحصد مراكز متقدمة في أبرز التصنيفات العالمية والعربية",
+   "url": "https://taleemalyoum.com/%d8%ad%d8%b5%d8%a7%d8%af-2026-%d8%ac%d8%a7%d9%85%d8%b9%d8%a9-%d8%a8%d9%88%d8%b1%d8%b3%d8%b9%d9%8a%d8%af-%d8%aa%d8%b1%d8%b3%d8%ae-%d8%ad%d8%b6%d9%88%d8%b1%d9%87%d8%a7-%d8%b9%d9%84%d9%89-%d8%ae%d8%b1/",
+   "date": null,
+   "image": null,
+   "excerpt": "",
+   "source": "التعليم اليوم",
+   "sourceId": "taleem-alyoum"
   }
  ]
 }
